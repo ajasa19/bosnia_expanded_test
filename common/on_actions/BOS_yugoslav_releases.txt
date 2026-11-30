@@ -15,17 +15,7 @@ on_actions = {
                     delete_unit = { state = 104 }   # Bosnia
                     delete_unit = { state = 804 }   # Herzegovina
 
-                    # 2. Make Croatia and Slovenia independent
-                    if = {
-                        limit = { NOT = { country_exists = CRO } }
-                        release = CRO
-                    }
-                    if = {
-                        limit = { NOT = { country_exists = SLV } }
-                        release = SLV
-                    }
-
-                    # 3. Hand over divisions out of the 15 that are left:
+                    # 2. Hand over divisions out of the 15 that are left:
                     #    Croatia 4, Slovenia 1, Bosnia 2 (Yugoslavia keeps 8)
                     transfer_units_fraction = {
                         target = CRO
