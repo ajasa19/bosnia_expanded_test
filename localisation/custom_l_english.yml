@@ -1,5 +1,9 @@
 ﻿l_english:
 
+########  CUSTOM BOOKMARK TEXT  #########
+ BOS_GATHERING_STORM_DESC:0 "Your description of Bosnia in 1936."
+
+
 ########  CUSTOM EFFECT TOOLTIPS  #########
 bosnia_corruption_crackdown:0 "This focus will initiate Spaho's policy to combat the §RCorruption§!."
 bosnia_ban_islamski:0 "This focus will lead Bosnia down into becoming an §CEthnostate§!"

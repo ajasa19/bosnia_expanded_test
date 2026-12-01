@@ -7,12 +7,12 @@ bookmarks = {
 		default_country = "GER"
 		default = yes
 
-		filters = { new_content continent }
+		#filters = { new_content continent }
 		# filters can also contain 'label'
 		# in that case the countries below can have 'label = { label_1 }' or 'label = { label_1 label_2 }'
 		# all these labels will be gathered and displayed as filter buttons
 
-		# sort_unplayed_first = no            # defaults to yes: countries with unplayed content are listed first
+		sort_unplayed_first = no            # defaults to yes: countries with unplayed content are listed first
 		# include_majors_in_minor_list = no   # defaults to yes: when a filter is active, majors also show in the mini list
 		# apply_filter_to_majors = yes        # defaults to no: when yes, the major row also respects the filter (only majors matching it are shown)
 		# apply_filter_to_other_country = yes # defaults to no: by default the "other" (---) entry is always shown; when yes it respects the filter too
@@ -461,22 +461,14 @@ bookmarks = {
 				YUG_dissolve_serbia
 			}
 		}
+		
 		"BOS"={
-			minor = yes
-			history = "BOS_GATHERING_STORM_DESC"
-			ideology = democratic
-			version = base_game
-			ideas = {
-				chetnik_opposition
-				bosnian_army_2
-				croatian_nationalism
-			}
-			focuses = {
-				BOS_proclaim_greater_bosnia
-				BOS_restore_the_kingdom
-				BOS_form_balkan_socialist_federal_union
-			}
+    		minor = yes
+    		history = "BOS_GATHERING_STORM_DESC"
+    		ideology = democratic
+    		version = base_game
 		}
+		
 		# Check bottom for CHI with NCNS
 		"CHI"={
 			minor = yes
