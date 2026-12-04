@@ -840,7 +840,7 @@ focus_tree = {
     }
 
     focus = {
-        id = BOS_bosnian_awakening
+        id = BOS_rapid_rearmament
         icon = GFX_goal_generic_national_unity
         x = 0
         y = 1
@@ -866,8 +866,29 @@ focus_tree = {
         available_if_capitulated = no
 
         completion_reward = {
-            add_political_power = 100
-            add_stability = 0.10
+            104 = {
+                if = {
+                    limit = { is_controlled_by = ROOT }
+                    add_extra_state_shared_building_slots = 1
+                    add_building_construction = {
+                        type = arms_factory
+                        level = 1
+                        instant_build = yes
+                    }
+                }
+            }
+            804 = {
+                if = {
+                    limit = { is_controlled_by = ROOT }
+                    add_extra_state_shared_building_slots = 1
+                    add_building_construction = {
+                        type = arms_factory
+                        level = 1
+                        instant_build = yes
+                    }
+                }
+            }
+            country_event = { id = bosnia.33 days = 5 }
         }
     }
 
@@ -932,45 +953,13 @@ focus_tree = {
     }
 
     focus = {
-        id = BOS_travnik_convention
-        icon = GFX_goal_generic_political_pressure
-        x = 0
-        y = 1
-        prerequisite = { focus = BOS_bosnian_awakening }
-        relative_position_id = BOS_bosnian_awakening
-
-        cost = 10
-
-        ai_will_do = {
-            factor = 4
-        }
-
-        available = {
-
-        }
-
-        bypass = {
-
-        }
-
-        cancel_if_invalid = yes
-        continue_if_invalid = no
-        available_if_capitulated = no
-
-        completion_reward = {
-            add_stability = 0.10
-            add_war_support = 0.10
-        }
-    }
-
-    focus = {
         id = BOS_respect_the_1909_borders
         icon = GFX_goal_generic_defence
         x = -2
-        y = 1
-        prerequisite = { focus = BOS_travnik_convention }
+        y = 2
+        prerequisite = { focus = BOS_rapid_rearmament }
         mutually_exclusive = { focus = BOS_sanjak_declaration }
-        relative_position_id = BOS_travnik_convention
+        relative_position_id = BOS_rapid_rearmament
 
         cost = 5
 
@@ -1134,10 +1123,10 @@ focus_tree = {
         id = BOS_sanjak_declaration
         icon = GFX_goal_generic_more_territorial_claims
         x = 2
-        y = 1
-        prerequisite = { focus = BOS_travnik_convention }
+        y = 2
+        prerequisite = { focus = BOS_rapid_rearmament }
         mutually_exclusive = { focus = BOS_respect_the_1909_borders }
-        relative_position_id = BOS_travnik_convention
+        relative_position_id = BOS_rapid_rearmament
 
         cost = 5
 
@@ -1298,6 +1287,7 @@ focus_tree = {
 
         completion_reward = {
             add_political_power = 100
+            add_ideas = dalmatian_ideas
         }
     }
 
@@ -1425,7 +1415,9 @@ focus_tree = {
         }
 
         completion_reward = {
-            add_political_power = 50
+            add_political_power = -100
+            add_stability = -0.10
+            add_ideas = BOS_contested_legitimacy
         }
     }
 
@@ -1445,6 +1437,7 @@ focus_tree = {
 
         completion_reward = {
             add_political_power = 50
+            country_event = { id = bosnia.36 }
         }
     }
 
@@ -1520,23 +1513,7 @@ focus_tree = {
                     legitimate_heir
                 }
             }
-        }
-    }
-
-    focus = {
-        id = BOS_right_to_rule
-        icon = GFX_focus_BOS_restore_the_kingdom
-        x = 0
-        y = 1
-        prerequisite = { focus = BOS_restore_the_kingdom }
-        relative_position_id = BOS_restore_the_kingdom
-
-        cost = 5
-
-        ai_will_do = { factor = 4 }
-
-        completion_reward = {
-            add_political_power = 50
+            country_event = { id = bosnia.34 days = 5 }
         }
     }
 
@@ -1553,7 +1530,7 @@ focus_tree = {
         ai_will_do = { factor = 4 }
 
         completion_reward = {
-            add_political_power = 50
+            add_war_support = 0.05
             create_wargoal = {
                 type = annex_everything
                 target = HUN
@@ -1575,7 +1552,6 @@ focus_tree = {
         ai_will_do = { factor = 4 }
 
         completion_reward = {
-            add_political_power = 50
             create_wargoal = {
                 type = annex_everything
                 target = SLV
@@ -1611,7 +1587,7 @@ focus_tree = {
         icon = GFX_focus_BOS_restore_the_kingdom
         x = -3
         y = 1
-        prerequisite = { focus = BOS_revenge_for_the_crusades focus = BOS_avenge_the_kotromanic_family focus = BOS_right_to_rule}
+        prerequisite = { focus = BOS_revenge_for_the_crusades focus = BOS_avenge_the_kotromanic_family focus = BOS_restore_the_kingdom}
         relative_position_id = BOS_revenge_for_the_crusades
 
         cost = 5
@@ -1979,10 +1955,10 @@ focus_tree = {
     focus = {
         id = BOS_form_illyria
         icon = GFX_focus_BOS_form_illyria
-        x = 0
+        x = 2
         y = 1
-        prerequisite = { focus = BOS_standardize_laws }
-        relative_position_id = BOS_standardize_laws
+        prerequisite = { focus = BOS_invite_albania }
+        relative_position_id = BOS_invite_albania
 
         cost = 10
 
@@ -3380,7 +3356,7 @@ focus_tree = {
         id = BOS_declare_new_lands_secure
         icon = GFX_focus_BOS_restore_the_kingdom
         x = 0
-        y = 1
+        y = 2
         prerequisite = { focus = BOS_campaign_of_terror focus = BOS_mass_conversion focus = BOS_land_confiscation}
         relative_position_id = BOS_mass_conversion
 
@@ -3390,33 +3366,17 @@ focus_tree = {
 
         completion_reward = {
             add_political_power = 50
-        }
-    }
-
-    focus = {
-        id = BOS_lilies_shall_spread
-        icon = GFX_focus_BOS_restore_the_kingdom
-        x = 0
-        y = 2
-        prerequisite = { focus = BOS_declare_new_lands_secure}
-        relative_position_id = BOS_declare_new_lands_secure
-
-        cost = 5
-
-        ai_will_do = { factor = 4 }
-
-        completion_reward = {
-            add_political_power = 50
+            country_event = { id = bosnia.35 days = 5 }
         }
     }
 
     focus = {
         id = BOS_war_on_communism
         icon = GFX_focus_focus_fra_fascist_threat
-        prerequisite = { focus = BOS_lilies_shall_spread  }
+        prerequisite = { focus = BOS_declare_new_lands_secure }
         x = 0
         y = 3
-        relative_position_id = BOS_lilies_shall_spread
+        relative_position_id = BOS_declare_new_lands_secure
 
         cost = 5
 
@@ -3452,10 +3412,10 @@ focus_tree = {
     focus = {
         id = BOS_balkan_domination
         icon = GFX_focus_generic_strike_at_democracy1
-        prerequisite = { focus = BOS_lilies_shall_spread focus = BOS_right_to_rule}
+        prerequisite = { focus = BOS_declare_new_lands_secure focus = BOS_restore_the_kingdom }
         relative_position_id = BOS_bosniakism
         x = -5
-        y = 8
+        y = 7
 
         cost = 10
 

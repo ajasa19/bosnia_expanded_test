@@ -1133,6 +1133,84 @@ ideas = {
             }
         }
 
+        dalmatian_ideas = {
+
+            allowed = {
+                always = yes
+            }
+
+            allowed_civil_war = {
+                always = yes
+            }
+
+            removal_cost = -1
+
+            picture = great_depression
+
+            modifier = {
+                army_morale_factor = 0.05
+                land_reinforce_rate = 0.05
+            }
+        }
+
+        BOS_contested_legitimacy = {
+
+            allowed = {
+                always = yes
+            }
+
+            allowed_civil_war = {
+                always = yes
+            }
+
+            removal_cost = -1
+
+            picture = great_depression
+
+            modifier = {
+                political_power_gain = -0.10
+            }
+        }
+
+        BOS_constitutional_monarchy = {
+
+            allowed = {
+                always = yes
+            }
+
+            allowed_civil_war = {
+                always = yes
+            }
+
+            removal_cost = -1
+
+            picture = great_depression
+
+            modifier = {
+                industrial_capacity_factory = 0.10
+            }
+        }
+
+        BOS_absolute_monarchy = {
+
+            allowed = {
+                always = yes
+            }
+
+            allowed_civil_war = {
+                always = yes
+            }
+
+            removal_cost = -1
+
+            picture = great_depression
+
+            modifier = {
+                army_org_factor = 0.05
+                army_morale_factor = 0.05
+            }
+        }
+
 		
 	}
 }

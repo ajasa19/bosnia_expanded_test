@@ -261,14 +261,11 @@
  BOS_one_and_only:0 "Jedna si Jedina"
  BOS_one_and_only_desc:0 "For too long, Bosnia has been a pawn of greater powers. Our interests have been sacrificed and our future decided abroad. Those days must end. Bosnia shall stand sovereign and independent, beholden to no foreign master."
 
- BOS_bosnian_awakening:0 "Bosnia's Awakening"
- BOS_bosnian_awakening_desc:0 "For generations, Bosnia has struggled to find its place among the nations of Europe. Now, the Bosnian people must rediscover their strength, pride, and common purpose. A new awakening is upon us."
+ BOS_rapid_rearmament:0 "Rapid Re-armament"
+ BOS_rapid_rearmament_desc:0 "For generations, Bosnia has fought greater powers on its own. We cannot rely on foreign guarantees or alliances to protect us. Our survival depends on our ability to defend ourselves. It is time to rearm and prepare for the challenges ahead."
 
  BOS_establish_old_connections:0 "Establish Old Connections"
  BOS_establish_old_connections_desc:0 "Bosnia cannot stand alone. Our history is deeply tied to the great powers of the Balkans. It is time to renew these ties and remind our neighbours that Bosnia can be a valuable friend and partner."
-
- BOS_travnik_convention:0 "Travnik Convention"
- BOS_travnik_convention_desc:0 "Representatives of Bosnia's political and national movements gather in Travnik to discuss their homeland's future. It is time to set aside internal disagreements and establish a common vision for a sovereign Bosnia."
 
  BOS_respect_the_1909_borders:0 "Respect the 1909 Borders"
  BOS_respect_the_1909_borders_desc:0 "The borders established in the aftermath of the Bosnian Crisis of 1908 must be respected. Bosnia seeks no unnecessary expansion or foreign conflicts. Our priority must be defending the lands already under our control."
@@ -300,7 +297,7 @@
  BOS_support_dalmatia:0 "Support Dalmatia"
  BOS_support_dalmatia_desc:0 "Dalmatian separatists await our commitment before declaring independence. We must prepare our armed forces to support their uprising and open a new front along the Una."
 
- BOS_government_legitimacy:0 "Government Legitimacy"
+ BOS_government_legitimacy:0 "Question of Legitimacy"
  BOS_government_legitimacy_desc:0 "With our claims to Novi Pazar formalized and Dalmatia's independence secured, we must establish Bosnia's legitimacy to decide the region's future."
  BOS_debate_succession:0 "Debate the Succession"
  BOS_debate_succession_desc:0 "Political leaders must settle the question of succession before Bosnia can restore its kingdom and establish a lasting government."
@@ -311,15 +308,13 @@
  BOS_restore_the_kingdom:0 "Restore the Kingdom of Bosnia"
  BOS_restore_the_kingdom_desc:0 "With Bosnia's historic lands reunited, we can restore the Kingdom of Bosnia and once again take our place among Europe's monarchies."
 
- BOS_right_to_rule:0 "Right to Rule"
- BOS_right_to_rule_desc:0 "Even with the efforts to unify the regions, there continues to be resistance to the Bosnian crown, we must address this issue now and decide how the kingdom should be governed."
  BOS_revenge_for_the_crusades:0 "Revenge for the Crusades"
  BOS_revenge_for_the_crusades_desc:0 "Settle an ancient score and avenge the Crusades."
  BOS_never_forgive_coloman:0 "Coloman's Retribution"
  BOS_never_forgive_coloman_desc:0 "Coloman's actions will not be forgotten or forgiven."
  BOS_declare_the_bosnian_empire:0 "Declare the Bosnian Empire"
  BOS_declare_the_bosnian_empire_desc:0 "Raise Bosnia to the status of an empire."
- BOS_conquer_slovenia:0 "Conquer Slovenia"
+ BOS_conquer_slovenia:0 "March to Triglav"
  BOS_conquer_slovenia_desc:0 "Our ambitions now extend to Slovenia. We will bring it under Bosnian authority and extend our influence farther across the Balkans."
 
  BOS_meet_croation_diplomats:0 "Meet Croatian Diplomats"
@@ -338,9 +333,6 @@
  BOS_land_confiscation_desc:0 "Land is confiscated from communities deemed disloyal and redistributed to supporters, consolidating the regime's influence at the expense of local ties."
  BOS_declare_new_lands_secure:0 "Declare the New Lands Secure"
  BOS_declare_new_lands_secure_desc:0 "After reshaping the political order and redistributing land, the government proclaims the new territories secure, despite the resentment its policies have created."
- BOS_lilies_shall_spread:0 "The Lilies Shall Spread"
- BOS_lilies_shall_spread_desc:0 "With Bosnian authority extended across the new lands, the lilies become a symbol of our expanding ambitions. We now turn our attention to the wider Balkans."
-
  BOS_illyrian_awkaning:0 "Illyrian Awakening"
  BOS_illyrian_awkaning_desc:0 "The memory of ancient Illyria has endured through centuries of foreign rule. As nations rediscover their histories, we too must embrace our past. The Illyrian idea offers the foundation for a movement capable of uniting the peoples of our region."
  BOS_illyrian_union:0 "Illyrian Union"

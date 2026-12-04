@@ -648,6 +648,83 @@ country_event = {
         add_political_power = 50            
     }
 }
+
+country_event = {
+    id = bosnia.33
+    title = bosnia.33.t
+    desc = bosnia.33.d
+    picture = GFX_country_event_tuzla_conference
+
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = {
+        name = bosnia.33.a
+        add_stability = 0.10
+        add_war_support = 0.10
+    }
+}
+
+country_event = {
+    id = bosnia.34
+    title = bosnia.34.t
+    desc = bosnia.34.d
+    picture = GFX_country_event_republic_proclaimed
+
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = {
+        name = bosnia.34.a
+        add_stability = 0.10
+    }
+}
+
+country_event = {
+    id = bosnia.35
+    title = bosnia.35.t
+    desc = bosnia.35.d
+    picture = GFX_country_event_republic_proclaimed
+
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = {
+        name = bosnia.35.a
+        add_political_power = 50
+    }
+}
+
+country_event = {
+    id = bosnia.36
+    title = bosnia.36.t
+    desc = bosnia.36.d
+    picture = GFX_country_event_republic_proclaimed
+
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = {
+        name = bosnia.36.a
+        set_politics = {
+            ruling_party = neutrality
+            elections_allowed = yes
+        }
+        remove_ideas = BOS_contested_legitimacy
+        add_ideas = BOS_constitutional_monarchy
+        add_stability = 0.10
+    }
+
+    option = {
+        name = bosnia.36.b
+        set_politics = {
+            ruling_party = neutrality
+            elections_allowed = no
+        }
+        remove_ideas = BOS_contested_legitimacy
+        add_ideas = BOS_absolute_monarchy
+    }
+}
     
 # Albania receives the invitation (ROOT = Albania, FROM = Bosnia)
 country_event = {
@@ -793,7 +870,7 @@ country_event = {
             transfer_troops = yes
         }
         add_political_power = -200
-        add_stability = -0.15
+        add_stability = -0.20
     }
 }
 
@@ -809,15 +886,15 @@ country_event = {
     option = {
         name = bosnia.204.a
         ai_chance = { base = 50 }
-        add_political_power = -200
-        add_stability = -0.15
+        release_puppet = MNT
+        add_stability = 0.15
     }
 
     option = {
         name = bosnia.204.b
         ai_chance = { base = 50 }
-        release_puppet = MNT
-        add_stability = 0.15
+        add_political_power = -200
+        add_stability = -0.20
     }
 
 }
