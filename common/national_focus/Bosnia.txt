@@ -77,7 +77,7 @@ focus_tree = {
 
     focus = {
         id = BOS_establish_parliament
-        icon = GFX_focus_eng_concessions_to_the_trade_unions
+        icon = GFX_focus_ETH_re-convene_the_parliament
         x = 0
         y = 1
         prerequisite = { focus = BOS_bmo_congress }
@@ -175,7 +175,7 @@ focus_tree = {
 
     focus = {
         id = BOS_economic_prosperity
-        icon = GFX_goal_generic_positive_trade_relations
+        icon = GFX_focus_generic_economic_recovery
         x = 0
         y = 1
         prerequisite = { focus = BOS_bosnian_national_bank }
@@ -207,7 +207,7 @@ focus_tree = {
 
     focus = {
         id = BOS_democratic_forces
-        icon = GFX_focus_generic_military_mission
+        icon = GFX_focus_generic_advanced_military_studies
         x = -1
         y = 2
         prerequisite = { focus = BOS_economic_prosperity }
@@ -271,7 +271,7 @@ focus_tree = {
 
     focus = {
         id = BOS_corruption_crackdown
-        icon = GFX_focus_rom_parties_end
+        icon = GFX_focus_ARG_crackdown_on_corruption
         x = 0
         y = 3
         prerequisite = { focus = BOS_universal_healthcare }
@@ -488,7 +488,7 @@ focus_tree = {
 
     focus = {
         id = BOS_join_the_allies
-        icon = GFX_goal_anschluss
+        icon = GFX_focus_ARG_join_the_allies
         x = 0
         y = 2
         prerequisite = { focus = BOS_improve_relations_with_britain }
@@ -562,7 +562,7 @@ focus_tree = {
 
     focus = {
         id = BOS_prepare_for_storm
-        icon = GFX_goal_generic_fortify_city
+        icon = GFX_goal_fortify_the_westwall
         x = 0
         y = 5
         prerequisite = { focus = BOS_corruption_crackdown focus = BOS_united_against_fascism focus = BOS_seek_alliances }
@@ -595,7 +595,7 @@ focus_tree = {
 
     focus = {
         id = BOS_war_propaganda
-        icon = GFX_goal_generic_major_war
+        icon = GFX_goal_generic_propaganda
         x = 0
         y = 1
         prerequisite = { focus = BOS_prepare_for_storm }
@@ -696,7 +696,7 @@ focus_tree = {
 
     focus = {
         id = BOS_education_reform_n
-        icon = GFX_focus_BOS_education_reform_n_legacy
+        icon = GFX_focus_generic_education
         x = -2
         y = 1
         prerequisite = { focus = BOS_empower_united_muslim_organization }
@@ -841,7 +841,7 @@ focus_tree = {
 
     focus = {
         id = BOS_rapid_rearmament
-        icon = GFX_goal_generic_national_unity
+        icon = GFX_focus_secret_rearmament
         x = 0
         y = 1
         prerequisite = { focus = BOS_one_and_only }
@@ -894,7 +894,7 @@ focus_tree = {
 
     focus = {
         id = BOS_establish_old_connections
-        icon = GFX_goal_generic_improve_relations
+        icon = GFX_focus_generic_phone
         x = 0
         y = 1
         prerequisite = { focus = BOS_seek_neighbouring_recognition }
@@ -1402,7 +1402,7 @@ focus_tree = {
 
     focus = {
         id = BOS_government_legitimacy
-        icon = GFX_focus_BOS_integrate_montenegro
+        icon = GFX_focus_INS_eventual_autonomy
         x = 0
         y = 2
         prerequisite = { focus = BOS_sanjak_declaration }
@@ -1423,7 +1423,7 @@ focus_tree = {
 
     focus = {
         id = BOS_debate_succession
-        icon = GFX_focus_BOS_integrate_montenegro
+        icon = GFX_focus_generic_monarchy_2
         x = 0
         y = 1
         prerequisite = { focus = BOS_government_legitimacy }
@@ -1519,7 +1519,7 @@ focus_tree = {
 
     focus = {
         id = BOS_never_forgive_coloman
-        icon = GFX_focus_BOS_restore_the_kingdom
+        icon = GFX_focus_generic_attack_hungary
         x = -2
         y = 1
         prerequisite = { focus = BOS_balkan_domination }
@@ -1541,7 +1541,7 @@ focus_tree = {
 
     focus = {
         id = BOS_conquer_slovenia
-        icon = GFX_focus_BOS_restore_the_kingdom
+        icon = GFX_focus_generic_attack_slovenia
         x = -4
         y = 1
         prerequisite = { focus = BOS_balkan_domination }
@@ -1562,7 +1562,7 @@ focus_tree = {
 
     focus = {
         id = BOS_revenge_for_the_crusades
-        icon = GFX_focus_BOS_restore_the_kingdom
+        icon = GFX_focus_mex_triumph_over_the_cristeros
         x = -3
         y = 2
         prerequisite = { focus = BOS_conquer_slovenia focus = BOS_never_forgive_coloman }
@@ -1778,7 +1778,7 @@ focus_tree = {
 
     focus = {
         id = BOS_salona_conference
-        icon = GFX_goal_generic_positive_trade_relations
+        icon = GFX_focus_SIA_the_midnight_meeting
         x = 0
         y = 2
         prerequisite = { focus = BOS_invite_slovenia }
@@ -1858,7 +1858,7 @@ focus_tree = {
 
     focus = {
         id = BOS_reclaim_coastal_territory
-        icon = GFX_focus_BOS_reclaim_coastal_territory
+        icon = GFX_focus_attack_italy
         x = -1
         y = 1
         prerequisite = { focus = BOS_form_illyria }
@@ -1937,7 +1937,7 @@ focus_tree = {
 
     focus = {
         id = BOS_standardize_laws
-        icon = GFX_focus_BOS_restore_the_kingdom
+        icon = GFX_focus_AUS_lawmaking_leniency
         x = 0
         y = 1
         prerequisite = { focus = BOS_invite_albania }
@@ -2164,7 +2164,7 @@ focus_tree = {
 
     focus = {
         id = BOS_doctrine_of_jihad
-        icon = GFX_goal_generic_military_sphere
+        icon = GFX_focus_generic_islamic_propaganda
         prerequisite = { focus = BOS_sharia_law_code }
         relative_position_id = BOS_sharia_law_code
         x = 0
@@ -2289,7 +2289,7 @@ focus_tree = {
 
     focus = {
         id = BOS_crescent_triumps_over_cross
-        icon = GFX_focus_mex_triumph_over_the_cristeros
+        icon = GFX_focus_ARG_state_atheism
         prerequisite = { focus = BOS_construct_new_madrasas }
         mutually_exclusive = { focus = BOS_christian_tolerance }
         relative_position_id = BOS_construct_new_madrasas
@@ -2536,7 +2536,7 @@ focus_tree = {
 
     focus = {
         id = BOS_crush_the_kemalists
-        icon = GFX_focus_generic_attack_turkey
+        icon = GFX_focus_TUR_purge_the_kemalists
         prerequisite = { focus = BOS_adopt_title_khalifa }
         relative_position_id = BOS_adopt_title_khalifa
         x = -3
@@ -2716,7 +2716,7 @@ focus_tree = {
 
     focus = {
         id = BOS_the_two_mosques
-        icon = GFX_goal_generic_major_war
+        icon = GFX_focus_ETH_an_arabic_base
         prerequisite = { focus = BOS_attack_the_heart_of_christianity }
         relative_position_id = BOS_attack_the_heart_of_christianity
         x = 0
@@ -2833,7 +2833,7 @@ focus_tree = {
 
     focus = {
         id = BOS_ban_foreign_propaganda
-        icon = GFX_focus_generic_support_the_left_right
+        icon = GFX_focus_PER_limit_foreign_influence
         prerequisite = { focus = BOS_national_restoration }
         relative_position_id = BOS_national_restoration
         x = 0
@@ -3016,7 +3016,7 @@ focus_tree = {
 
     focus = {
         id = BOS_sign_the_tripartite_pact
-        icon = GFX_goal_anschluss
+        icon = GFX_faction_logo_axis
         prerequisite = { focus = BOS_appeal_to_hitler }
         mutually_exclusive = { focus = BOS_bosnia_over_all }
         relative_position_id = BOS_appeal_to_hitler
@@ -3354,7 +3354,7 @@ focus_tree = {
     
     focus = {
         id = BOS_declare_new_lands_secure
-        icon = GFX_focus_BOS_restore_the_kingdom
+        icon = GFX_focus_eng_move_to_secure_the_dominions
         x = 0
         y = 2
         prerequisite = { focus = BOS_campaign_of_terror focus = BOS_mass_conversion focus = BOS_land_confiscation}
@@ -3372,7 +3372,7 @@ focus_tree = {
 
     focus = {
         id = BOS_war_on_communism
-        icon = GFX_focus_focus_fra_fascist_threat
+        icon = GFX_focus_GER_end_european_communism
         prerequisite = { focus = BOS_declare_new_lands_secure }
         x = 0
         y = 3
@@ -3411,7 +3411,7 @@ focus_tree = {
 
     focus = {
         id = BOS_balkan_domination
-        icon = GFX_focus_generic_strike_at_democracy1
+        icon = GFX_focus_generic_balkans_focus
         prerequisite = { focus = BOS_declare_new_lands_secure focus = BOS_restore_the_kingdom }
         relative_position_id = BOS_bosniakism
         x = -5
@@ -3591,7 +3591,7 @@ focus_tree = {
 
     focus = {
         id = BOS_tuzla_conference
-        icon = GFX_goal_generic_intelligence_exchange
+        icon = GFX_focus_generic_conference
         prerequisite = { focus = BOS_regional_stabilisation }
         relative_position_id = BOS_regional_stabilisation
         x = 0
@@ -5067,7 +5067,7 @@ focus_tree = {
 
     focus = {
         id = BOS_assist_the_partisans
-        icon = GFX_focus_generic_join_comintern
+        icon = GFX_goal_support_communism
         prerequisite = { focus = BOS_discredit_the_accords }
         mutually_exclusive = { focus = BOS_bosna_zove }
         x = 45
@@ -5106,7 +5106,7 @@ focus_tree = {
 
     focus = {
         id = BOS_denounce_the_upper_class
-        icon = GFX_focus_eng_concessions_to_the_trade_unions
+        icon = GFX_focus_spr_class_war
         prerequisite = { focus = BOS_assist_the_partisans }
         x = -2
         y = 1
@@ -5142,7 +5142,7 @@ focus_tree = {
 
     focus = {
         id = BOS_the_right_of_the_workers
-        icon = GFX_focus_generic_military_academy
+        icon = GFX_focus_generic_workers
         prerequisite = { focus = BOS_assist_the_partisans }
         x = 2
         y = 1
@@ -5178,7 +5178,7 @@ focus_tree = {
 
     focus = {
         id = BOS_the_sarajevo_march
-        icon = GFX_focus_focus_fra_revolution_utmost
+        icon = GFX_focus_AUS_union_of_danubian_socialist_republics
         prerequisite = { focus = BOS_the_right_of_the_workers }
         prerequisite = { focus = BOS_denounce_the_upper_class }
         x = -2
@@ -5215,7 +5215,7 @@ focus_tree = {
 
     focus = {
         id = BOS_secure_the_new_state
-        icon = GFX_focus_generic_support_the_left_right
+        icon = GFX_focus_PRC_the_central_committee
         prerequisite = { focus = BOS_the_sarajevo_march }
         x = 0
         y = 1
@@ -5252,7 +5252,7 @@ focus_tree = {
 
     focus = {
         id = BOS_education_reform_c
-        icon = GFX_focus_BOS_education_reform_c
+        icon = GFX_focus_NOR_moscows_education_centers
         prerequisite = { focus = BOS_secure_the_new_state }
         x = -2
         y = 1
@@ -5288,7 +5288,7 @@ focus_tree = {
 
     focus = {
         id = BOS_the_destruction_of_nationalism
-        icon = GFX_focus_spr_the_anti_fascist_workers_revolution
+        icon = GFX_SOV_collectivist_propaganda_ccp_2d_sov_compatibility
         prerequisite = { focus = BOS_education_reform_c }
         x = 0
         y = 1
@@ -5361,7 +5361,7 @@ focus_tree = {
 
     focus = {
         id = BOS_nationalize_the_banks
-        icon = GFX_focus_generic_self_management
+        icon = GFX_SOV_the_trade_union_as_labor_organizer_ccp_2d_sov_compatibility
         prerequisite = { focus = BOS_integrate_socialist_economy }
         x = 0
         y = 1
@@ -5521,7 +5521,7 @@ focus_tree = {
 
     focus = {
         id = BOS_glory_of_the_revolution
-        icon = GFX_focus_ger_great_red_menace
+        icon = GFX_focus_generic_spur_communist_revolutions
         prerequisite = { focus = BOS_invite_the_marshal focus = BOS_stalinist_doctrine  }
         x = -3
         y = 1
@@ -5557,7 +5557,7 @@ focus_tree = {
 
     focus = {
         id = BOS_join_the_comintern
-        icon = GFX_focus_generic_soviet_politics
+        icon = GFX_focus_generic_join_comintern
         prerequisite = { focus = BOS_stalinist_doctrine }  
         x = 0
         y = 1
@@ -5686,7 +5686,7 @@ focus_tree = {
 
     focus = {
         id = BOS_denounce_stalinism
-        icon = GFX_focus_spr_crush_the_revolution
+        icon = GFX_focus_eng_expose_the_belly_of_the_bear
         prerequisite = { focus = BOS_invite_the_marshal }
         x = 0
         y = 1
