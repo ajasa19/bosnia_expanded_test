@@ -242,7 +242,37 @@ spriteTypes = {
 
     SpriteType = {
         name = "GFX_focus_BOS_demand_sanjak"
-        texturefile = "gfx/interface/goals/focus_BOS_demand_sanjak.dds"
+        texturefile = "gfx/interface/goals/BOS_demand_sanjak.dds"
+    }
+
+    SpriteType = {
+        name = "GFX_focus_BOS_bosnia_over_all"
+        texturefile = "gfx/interface/goals/BOS_bosnia_over_all.dds"
+    }
+
+    SpriteType = {
+        name = "GFX_focus_BOS_deal_with_the_chetniks"
+        texturefile = "gfx/interface/goals/BOS_deal_with_the_chetniks.dds"
+    }
+
+    SpriteType = {
+        name = "GFX_focus_BOS_deal_with_the_croats"
+        texturefile = "gfx/interface/goals/BOS_deal_with_the_croats.dds"
+    }
+
+    SpriteType = {
+        name = "GFX_focus_BOS_illyrian_union"
+        texturefile = "gfx/interface/goals/BOS_illyrian_union.dds"
+    }
+
+    SpriteType = {
+        name = "GFX_focus_BOS_purge_yugoslav_sympathizers"
+        texturefile = "gfx/interface/goals/BOS_purge_yugoslav_sympathizers.dds"
+    }
+
+    SpriteType = {
+        name = "GFX_focus_BOS_sanjak_declaration"
+        texturefile = "gfx/interface/goals/BOS_sanjak_declaration.dds"
     }
 
     SpriteType = {
