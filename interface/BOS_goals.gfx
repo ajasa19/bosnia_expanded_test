@@ -319,5 +319,20 @@ spriteTypes = {
         name = "GFX_focus_BOS_education_reform_n_legacy"
         texturefile = "gfx/interface/goals/focus_BOS_education_reform_n_legacy.dds"
     }
+
+    SpriteType = {
+        name = "GFX_focus_BOS_meet_croation_diplomats"
+        texturefile = "gfx/interface/goals/BOS_meet_croation_diplomats.dds"
+    }
+
+    SpriteType = {
+        name = "GFX_focus_BOS_mostar_confrence"
+        texturefile = "gfx/interface/goals/BOS_mostar_confrence.dds"
+    }
+
+    SpriteType = {
+        name = "GFX_focus_BOS_gorazde_annoucment"
+        texturefile = "gfx/interface/goals/BOS_gorazde_annoucment.dds"
+    }
     
 }

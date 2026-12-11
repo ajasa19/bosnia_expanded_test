@@ -3195,7 +3195,7 @@ focus_tree = {
 
     focus = {
         id = BOS_meet_croation_diplomats  
-        icon = GFX_focus_BOS_restore_the_kingdom
+        icon = GFX_focus_BOS_meet_croation_diplomats
         x = -1
         y = 1
         prerequisite = { focus = BOS_bosniakism }
@@ -3210,9 +3210,9 @@ focus_tree = {
         }
     }
 
-        focus = {
+    focus = {
         id = BOS_mostar_confrence
-        icon = GFX_focus_BOS_restore_the_kingdom
+        icon = GFX_focus_BOS_mostar_confrence
         x = 0
         y = 1
         prerequisite = { focus = BOS_meet_croation_diplomats }
@@ -3246,7 +3246,7 @@ focus_tree = {
 
     focus = {
         id = BOS_gorazde_annoucment
-        icon = GFX_focus_BOS_restore_the_kingdom
+        icon = GFX_focus_BOS_gorazde_annoucment
         x = 0
         y = 1
         prerequisite = { focus = BOS_purge_yugoslav_sympathizers }
