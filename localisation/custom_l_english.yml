@@ -42,3 +42,7 @@ BOS_illyria_ADJ:0 "Illyrian"
 BOS_kingdom:0 "Kingdom of Bosnia"
 BOS_kingdom_DEF:0 "the Kingdom of Bosnia"
 BOS_kingdom_ADJ:0 "Bosnian"
+
+BOS_empire:0 "Bosnian Empire"
+BOS_empire_DEF:0 "the Bosnian Empire"
+BOS_empire_ADJ:0 "Bosnian"

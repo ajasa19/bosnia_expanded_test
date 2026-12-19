@@ -1584,7 +1584,7 @@ focus_tree = {
 
     focus = {
         id = BOS_declare_the_bosnian_empire
-        icon = GFX_focus_BOS_restore_the_kingdom
+        icon = GFX_focus_BOS_declare_the_bosnian_empire
         x = -3
         y = 1
         prerequisite = { focus = BOS_revenge_for_the_crusades focus = BOS_avenge_the_kotromanic_family focus = BOS_restore_the_kingdom}
@@ -1595,7 +1595,7 @@ focus_tree = {
         ai_will_do = { factor = 4 }
 
         completion_reward = {
-            add_political_power = 50
+            set_cosmetic_tag = BOS_empire
         }
     }
 
@@ -3206,7 +3206,12 @@ focus_tree = {
         ai_will_do = { factor = 4 }
 
         completion_reward = {
-            add_political_power = 50
+            CRO = {
+                add_opinion_modifier = {
+                    target = ROOT
+                    modifier = large_increase
+                }
+            }
         }
     }
 
@@ -3223,7 +3228,9 @@ focus_tree = {
         ai_will_do = { factor = 4 }
 
         completion_reward = {
-            add_political_power = 50
+            country_event = {
+                id = bosnia.205
+            }
         }
     }
 
@@ -3240,7 +3247,8 @@ focus_tree = {
         ai_will_do = { factor = 4 }
 
         completion_reward = {
-            add_political_power = 50
+            add_stability = 0.05
+            add_war_support = 0.05
         }
     }
 
@@ -3257,13 +3265,15 @@ focus_tree = {
         ai_will_do = { factor = 4 }
 
         completion_reward = {
-            add_political_power = 50
+            add_manpower = 10000
+            add_war_support = 0.05
+            add_ideas = bosniak_fevor
         }
     }
 
     focus = {
         id = BOS_revenge_for_opression
-        icon = GFX_focus_BOS_revenge_opression
+        icon = GFX_focus_BOS_revenge_for_oppresion
         prerequisite = { focus = BOS_gorazde_annoucment }
         relative_position_id = BOS_gorazde_annoucment
         x = 0
@@ -3303,7 +3313,7 @@ focus_tree = {
 
     focus = {
         id = BOS_campaign_of_terror
-        icon = GFX_focus_BOS_restore_the_kingdom
+        icon = GFX_focus_BOS_campaing_of_terror
         x = 2
         y = 1
         prerequisite = { focus = BOS_revenge_for_opression }
@@ -3314,13 +3324,14 @@ focus_tree = {
         ai_will_do = { factor = 4 }
 
         completion_reward = {
-            add_political_power = 50
+            add_stability = 0.10
+            add_ideas = campaign_of_terror
         }
     }
 
     focus = {
         id = BOS_mass_conversion
-        icon = GFX_focus_BOS_restore_the_kingdom
+        icon = GFX_focus_BOS_mass_conversion
         x = 0
         y = 1
         prerequisite = { focus = BOS_revenge_for_opression }
@@ -3331,13 +3342,14 @@ focus_tree = {
         ai_will_do = { factor = 4 }
 
         completion_reward = {
-            add_political_power = 50
+            add_stability = 0.10
+            add_manpower = 200000
         }
     }
 
     focus = {
         id = BOS_land_confiscation
-        icon = GFX_focus_BOS_restore_the_kingdom
+        icon = GFX_focus_BOS_land_confiscation
         x = -2
         y = 1
         prerequisite = { focus = BOS_revenge_for_opression }
@@ -3348,13 +3360,30 @@ focus_tree = {
         ai_will_do = { factor = 4 }
 
         completion_reward = {
-            add_political_power = 50
+            add_stability = 0.10
+            random_owned_controlled_state = {
+                limit = {
+                    NOT = { state = 104 }
+                    NOT = { state = 804 }
+                    free_building_slots = {
+                        building = arms_factory
+                        size > 0
+                        include_locked = yes
+                    }
+                }
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = arms_factory
+                    level = 1
+                    instant_build = yes
+                }
+            }
         }
     }
     
     focus = {
         id = BOS_declare_new_lands_secure
-        icon = GFX_focus_eng_move_to_secure_the_dominions
+        icon = GFX_focus_BOS_declare_new_lands_secure
         x = 0
         y = 2
         prerequisite = { focus = BOS_campaign_of_terror focus = BOS_mass_conversion focus = BOS_land_confiscation}
@@ -3365,7 +3394,8 @@ focus_tree = {
         ai_will_do = { factor = 4 }
 
         completion_reward = {
-            add_political_power = 50
+            remove_ideas = campaign_of_terror
+            add_ideas = bosniak_occupation
             country_event = { id = bosnia.35 days = 5 }
         }
     }
@@ -3684,7 +3714,7 @@ focus_tree = {
 
     focus = {
         id = BOS_operation_sloboda
-        icon = GFX_focus_BOS_operation_sloboda
+        icon = GFX_focus_BOS_opertation_sloboda
         prerequisite = { focus = BOS_deal_with_the_chetniks }
         relative_position_id = BOS_deal_with_the_chetniks
         x = 0

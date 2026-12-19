@@ -97,7 +97,7 @@ spriteTypes = {
 
     SpriteType = {
 	    name = "GFX_focus_BOS_root_out_the_ustase"
-		texturefile = "gfx/interface/goals/focus_BOS_root_out_the_ustase.dds"
+		texturefile = "gfx/interface/goals/BOS_root_out_the_ustase.dds"
     }
 
     SpriteType = {
@@ -333,6 +333,41 @@ spriteTypes = {
     SpriteType = {
         name = "GFX_focus_BOS_gorazde_annoucment"
         texturefile = "gfx/interface/goals/BOS_gorazde_annoucment.dds"
+    }
+
+    SpriteType = {
+        name = "GFX_focus_BOS_revenge_for_oppresion"
+        texturefile = "gfx/interface/goals/BOS_revenge_for_oppresion.dds"
+    }
+
+    SpriteType = {
+        name = "GFX_focus_BOS_land_confiscation"
+        texturefile = "gfx/interface/goals/BOS_land_confiscation.dds"
+    }
+
+    SpriteType = {
+        name = "GFX_focus_BOS_campaing_of_terror"
+        texturefile = "gfx/interface/goals/BOS_campaing_of_terror.dds"
+    }
+
+    SpriteType = {
+        name = "GFX_focus_BOS_mass_conversion"
+        texturefile = "gfx/interface/goals/BOS_mass_conversion.dds"
+    }
+
+    SpriteType = {
+        name = "GFX_focus_BOS_opertation_sloboda"
+        texturefile = "gfx/interface/goals/BOS_opertation_sloboda.dds"
+    }
+
+    SpriteType = {
+        name = "GFX_focus_BOS_declare_new_lands_secure"
+        texturefile = "gfx/interface/goals/BOS_declare_new_lands_secure.dds"
+    }
+
+    SpriteType = {
+        name = "GFX_focus_BOS_declare_the_bosnian_empire"
+        texturefile = "gfx/interface/goals/BOS_declare_the_bosnain_empire.dds"
     }
     
 }

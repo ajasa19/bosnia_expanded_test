@@ -163,15 +163,21 @@
  bosnia.202.a:0 "Peace is worth the price."
  bosnia.202.b:0 "The Muslim's demands are ludicrous!" 
 
+ bosnia.203.t:0 "The Future of Dalmatia"
+ bosnia.203.d:0 "With our assistance, Dalmatia has secured its freedom. Yet independence comes at a price, and the question remains: what will its new leaders offer in return for our past and continued support? We must decide whether Dalmatia should remain independent under Sarajevo's influence or be fully integrated into Bosnia. The latter, however, is unlikely to be welcomed by the Dalmatian population, and imposing direct rule may provoke considerable resistance."
+ bosnia.203.a:0 "Let them govern with our guidance."
+ bosnia.203.b:0 "Dalmatia will be annexed."
+
  bosnia.204.t:0 "Montenegro's Integration"
  bosnia.204.d:0 "Although the Bosniaks of Montenegro celebrate our arrival, the region remains politically unsettled, with much of its Orthodox population opposed to our rule. We must decide whether the price of maintaining direct control is worth paying, or whether we should allow the old authorities to govern the territory under our influence."
  bosnia.204.a:0 "Let them govern with our guidance."
  bosnia.204.b:0 "No price too high."
 
- bosnia.203.t:0 "The Future of Dalmatia"
- bosnia.203.d:0 "With our assistance, Dalmatia has secured its freedom. Yet independence comes at a price, and the question remains: what will its new leaders offer in return for our past and continued support? We must decide whether Dalmatia should remain independent under Sarajevo's influence or be fully integrated into Bosnia. The latter, however, is unlikely to be welcomed by the Dalmatian population, and imposing direct rule may provoke considerable resistance."
- bosnia.203.a:0 "Let them govern with our guidance."
- bosnia.203.b:0 "Dalmatia will be annexed."
+ bosnia.205.t:0 "The Mostar Conference"
+ bosnia.205.d:0 "Croatian representatives have arrived in Mostar to settle the future of relations between Bosnia and Croatia. We must decide whether to cooperate with the Ustaše, improve relations, or confront Croatia as an enemy."
+ bosnia.205.a:0 "Form a coalition with the Ustaše"
+ bosnia.205.b:0 "Establish better relations"
+ bosnia.205.c:0 "Declare Croatia an enemy state"
 
  #News
 

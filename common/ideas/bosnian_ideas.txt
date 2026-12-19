@@ -265,6 +265,86 @@ ideas = {
 			}
 		}
 
+		ustase_influence = {
+		
+			allowed = {
+				always = yes
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			picture = saf_ossewabrandwag_2
+
+			modifier = {
+				production_factory_max_efficiency_factor = -0.05
+				add_stability = 0.5
+			}
+		}
+
+		campaign_of_terror = {
+		
+			allowed = {
+				always = yes
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			picture = saf_ossewabrandwag_2
+
+			modifier = {
+				resistance_growth = -0.10
+			}
+		}
+
+		bosniak_occupation = {
+		
+			allowed = {
+				always = yes
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			picture = saf_ossewabrandwag_2
+
+			modifier = {
+				resistance_growth = -0.15
+				recruitable_population_factor = 0.10
+			}
+		}
+
+		bosniak_fevor = {
+		
+			allowed = {
+				always = yes
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			days = 365
+
+			picture = saf_ossewabrandwag_2
+
+			modifier = {
+				offence = 0.10
+				defence = 0.10
+			}
+		}
+
 		sarajevo_accords = {
 		
 			allowed = {

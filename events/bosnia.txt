@@ -898,6 +898,47 @@ country_event = {
     }
 
 }
+
+country_event = {
+    id = bosnia.205
+    title = bosnia.205.t
+    desc = bosnia.205.d
+    picture = GFX_report_event_generic_handshake
+
+    is_triggered_only = yes
+
+    option = {
+        name = bosnia.205.a
+        ai_chance = { base = 40 }
+        complete_national_focus = BOS_deal_with_the_croats
+        complete_national_focus = BOS_root_out_the_ustase
+        remove_ideas = croatian_nationalism
+        add_ideas = ustase_influence
+    }
+
+    option = {
+        name = bosnia.205.b
+        ai_chance = { base = 40 }
+        add_political_power = 100
+        add_stability = 0.10
+    }
+
+    option = {
+        name = bosnia.205.c
+        ai_chance = { base = 20 }
+        CRO = {
+            add_opinion_modifier = {
+                target = ROOT
+                modifier = large_decrease
+            }
+        }
+        create_wargoal = {
+            type = annex_everything
+            target = CRO
+            expire = 0
+        }
+    }
+}
   
     
 
