@@ -298,7 +298,7 @@ ideas = {
 			removal_cost = -1
 			days = 80
 
-			picture = campaign_of_terror
+			picture = generic_purge
 
 			modifier = {
 				resistance_growth = -0.10
@@ -378,7 +378,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = industrialisation
+			picture = eng_spirit_of_the_industrial_revolution
 
 			modifier = {
 				production_speed_buildings_factor = 0.1
@@ -397,7 +397,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = parliament_construction
+			picture = AFG_parliament_building_damaged
 
 			modifier = {
 				consumer_goods_factor = 0.03
@@ -436,7 +436,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = corruption
+			picture = ARG_political_corruption_modifier
 
 			modifier = {
 				stability_factor = -0.15
@@ -456,7 +456,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = corruption_2
+			picture = ARG_political_corruption_modifier
 
 			modifier = {
 				stability_factor = -0.12
@@ -476,7 +476,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = corruption_3
+			picture = ARG_political_corruption_modifier
 
 			modifier = {
 				stability_factor = -0.09
@@ -497,7 +497,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = no_fascism
+			picture = generic_fascism_banned
 
 			modifier = {
 				fascism_drift = -0.10 
@@ -538,7 +538,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = defensive_ideas
+			picture = generic_fortify_the_borders
 
 			modifier = {
 				production_speed_bunker_factor = 0.3 
@@ -558,7 +558,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = war_propaganda
+			picture = generic_radio_concern
 
 			modifier = {
 				war_support_weekly = 0.001 
@@ -642,7 +642,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = chetnik_opposition_2
+			picture = chetnik_opposition
 			
 			modifier = {
 				stability_factor = -0.35
@@ -662,7 +662,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = chetnik_opposition_3
+			picture = chetnik_opposition
 			
 			modifier = {
 				stability_factor = -0.15
@@ -682,7 +682,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = new_economy
+			picture = ARG_public_works_investment
 			
 			modifier = {
 				consumer_goods_factor = -0.1
@@ -704,7 +704,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = mobilisation_of_the_masses
+			picture = ast_volunteer_defence_corps
 			
 			modifier = {
 				conscription = 0.03  
@@ -785,7 +785,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = education_reform
+			picture = socialist_science_focus
 			
 			modifier = {
 				political_power_factor = 0.15   
@@ -843,7 +843,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = glory_revolution
+			picture = home_of_revolution
 			
 			modifier = {
 				conscription = 0.02
@@ -902,7 +902,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = federal_law
+			picture = HUN_treaty_of_triannon
 			
 			modifier = {
 				compliance_gain = 0.1
@@ -1050,8 +1050,9 @@ ideas = {
 			}
 
 			removal_cost = -1
+			days = 120
 
-			picture = ways_of_the_old
+			picture = ast_abandon_the_westminster_system
 			
 			modifier = {
 				neutrality_drift = 0.10    
@@ -1108,7 +1109,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = education_reform_n
+			picture = jap_supremacy_of_will
 			
 			modifier = {
 				research_speed_factor = 0.1    
