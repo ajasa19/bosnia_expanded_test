@@ -106,7 +106,7 @@ country_event = {
     id = bosnia.8
     title = bosnia.8.t
     desc = bosnia.8.d
-    picture = GFX_country_event_corruption
+    picture = GFX_BOS_event_corruption_policy
 
     is_triggered_only = yes
 
@@ -125,7 +125,7 @@ country_event = {
     id = bosnia.9
     title = bosnia.9.t
     desc = bosnia.9.d
-    picture = GFX_country_event_corruption
+    picture = GFX_BOS_event_corruption_progress
 
     is_triggered_only = yes
 
@@ -148,7 +148,7 @@ country_event = {
     id = bosnia.10
     title = bosnia.10.t
     desc = bosnia.10.d
-    picture = GFX_country_event_corruption
+    picture = GFX_BOS_event_corruption_arrests
 
     is_triggered_only = yes
 
@@ -252,7 +252,7 @@ country_event = {
     id = bosnia.15
     title = bosnia.15.t
     desc = bosnia.15.d
-    picture = GFX_country_event_sarajevo_protest
+    picture = GFX_BOS_event_serbian_unrest
 
     is_triggered_only = yes
 
@@ -268,7 +268,7 @@ country_event = {
     id = bosnia.16
     title = bosnia.16.t
     desc = bosnia.16.d
-    picture = GFX_country_event_sarajevo_protest
+    picture = GFX_BOS_event_albania_request
 
     is_triggered_only = yes
 
@@ -448,7 +448,8 @@ country_event = {
 
     option = {
         name = bosnia.23.a
-        add_stability = 0.02            
+        add_stability = 0.05
+        add_political_power = 25
     }
 }
 
@@ -604,7 +605,7 @@ country_event = {
     id = bosnia.31
     title = bosnia.31.t
     desc = bosnia.31.d
-    picture = GFX_country_event_sarajevo_protest
+    picture = GFX_BOS_event_march_sarajevo
 
     is_triggered_only = yes
 
@@ -653,7 +654,7 @@ country_event = {
     id = bosnia.33
     title = bosnia.33.t
     desc = bosnia.33.d
-    picture = GFX_country_event_tuzla_conference
+    picture = GFX_BOS_event_travnik_convention
 
     is_triggered_only = yes
     fire_only_once = yes
@@ -669,7 +670,7 @@ country_event = {
     id = bosnia.34
     title = bosnia.34.t
     desc = bosnia.34.d
-    picture = GFX_country_event_republic_proclaimed
+    picture = GFX_BOS_event_right_to_rule
 
     is_triggered_only = yes
     fire_only_once = yes
@@ -684,7 +685,7 @@ country_event = {
     id = bosnia.35
     title = bosnia.35.t
     desc = bosnia.35.d
-    picture = GFX_country_event_republic_proclaimed
+    picture = GFX_BOS_event_lilies_spread
 
     is_triggered_only = yes
     fire_only_once = yes
@@ -699,7 +700,7 @@ country_event = {
     id = bosnia.36
     title = bosnia.36.t
     desc = bosnia.36.d
-    picture = GFX_country_event_republic_proclaimed
+    picture = GFX_BOS_event_succession_debate
 
     is_triggered_only = yes
     fire_only_once = yes
@@ -725,13 +726,111 @@ country_event = {
         add_ideas = BOS_absolute_monarchy
     }
 }
+
+country_event = {
+    id = bosnia.37
+    title = bosnia.37.t
+    desc = bosnia.37.d
+    picture = GFX_BOS_event_alignment_debate
+
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = {
+        name = bosnia.37.a
+        add_political_power = 50
+        ENG = {
+            add_opinion_modifier = {
+                target = ROOT
+                modifier = small_increase
+            }
+        }
+        FRA = {
+            add_opinion_modifier = {
+                target = ROOT
+                modifier = small_increase
+            }
+        }
+    }
+
+    option = {
+        name = bosnia.37.b
+        add_political_power = 50
+        add_stability = 0.05
+    }
+}
+
+country_event = {
+    id = bosnia.39
+    title = bosnia.39.t
+    desc = bosnia.39.d
+    picture = GFX_BOS_event_workers_programme
+
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = {
+        name = bosnia.39.a
+        add_political_power = 100
+    }
+}
+
+country_event = {
+    id = bosnia.40
+    title = bosnia.40.t
+    desc = bosnia.40.d
+    picture = GFX_BOS_event_secure_state
+
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = {
+        name = bosnia.40.a
+        add_stability = 0.10
+        add_political_power = 50
+    }
+
+    option = {
+        name = bosnia.40.b
+        add_political_power = 100
+        add_stability = -0.05
+    }
+
+    option = {
+        name = bosnia.40.c
+        add_stability = 0.15
+    }
+}
+
+country_event = {
+    id = bosnia.41
+    title = bosnia.41.t
+    desc = bosnia.41.d
+    picture = GFX_BOS_event_bank_nationalisation
+
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = {
+        name = bosnia.41.a
+        add_political_power = 150
+        add_stability = -0.05
+    }
+
+    option = {
+        name = bosnia.41.b
+        add_political_power = 75
+        add_stability = 0.05
+    }
+
+}
     
 # Albania receives the invitation (ROOT = Albania, FROM = Bosnia)
 country_event = {
     id = bosnia.200
     title = bosnia.200.t
     desc = bosnia.200.d
-    picture = GFX_report_event_generic_handshake
+    picture = GFX_BOS_event_albania_invitation
 
     is_triggered_only = yes
     fire_only_once = yes
@@ -809,7 +908,7 @@ country_event = {
     id = bosnia.202
     title = bosnia.202.t
     desc = bosnia.202.d
-    picture = GFX_country_event_serbian_question
+    picture = GFX_BOS_event_sanjak_demand
 
     is_triggered_only = yes
     fire_only_once = yes
@@ -850,7 +949,7 @@ country_event = {
     id = bosnia.203
     title = bosnia.203.t
     desc = bosnia.203.d
-    picture = GFX_report_event_generic_handshake
+    picture = GFX_BOS_event_dalmatia_future
     is_triggered_only = yes
 
     option = {
@@ -878,7 +977,7 @@ country_event = {
     id = bosnia.204
     title = bosnia.204.t
     desc = bosnia.204.d
-    picture = GFX_report_event_generic_handshake
+    picture = GFX_BOS_event_montenegro_integration
 
     is_triggered_only = yes
     fire_only_once = yes
@@ -903,7 +1002,7 @@ country_event = {
     id = bosnia.205
     title = bosnia.205.t
     desc = bosnia.205.d
-    picture = GFX_report_event_generic_handshake
+    picture = GFX_BOS_event_mostar_conference
 
     is_triggered_only = yes
 

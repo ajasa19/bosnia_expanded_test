@@ -146,4 +146,115 @@ spriteTypes = {
 		name = "GFX_country_saint_sava"
 		texturefile = "gfx/event_pictures/country_event_saint_sava.dds"
 	}
+
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for event bosnia.200.
+	spriteType = {
+		name = "GFX_BOS_event_albania_invitation"
+		texturefile = "gfx/event_pictures/bosnia_draft_event_albania_invitation.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for event bosnia.16.
+	spriteType = {
+		name = "GFX_BOS_event_albania_request"
+		texturefile = "gfx/event_pictures/bosnia_draft_event_albania_request.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for event bosnia.37.
+	spriteType = {
+		name = "GFX_BOS_event_alignment_debate"
+		texturefile = "gfx/event_pictures/bosnia_draft_event_alignment_debate.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for event bosnia.41.
+	spriteType = {
+		name = "GFX_BOS_event_bank_nationalisation"
+		texturefile = "gfx/event_pictures/bosnia_draft_event_bank_nationalisation.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for event bosnia.10.
+	spriteType = {
+		name = "GFX_BOS_event_corruption_arrests"
+		texturefile = "gfx/event_pictures/bosnia_draft_event_corruption_arrests.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for event bosnia.8.
+	spriteType = {
+		name = "GFX_BOS_event_corruption_policy"
+		texturefile = "gfx/event_pictures/bosnia_draft_event_corruption_policy.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for event bosnia.9.
+	spriteType = {
+		name = "GFX_BOS_event_corruption_progress"
+		texturefile = "gfx/event_pictures/bosnia_draft_event_corruption_progress.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for event bosnia.203.
+	spriteType = {
+		name = "GFX_BOS_event_dalmatia_future"
+		texturefile = "gfx/event_pictures/bosnia_draft_event_dalmatia_future.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for event bosnia.35.
+	spriteType = {
+		name = "GFX_BOS_event_lilies_spread"
+		texturefile = "gfx/event_pictures/bosnia_draft_event_lilies_spread.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for event bosnia.31.
+	spriteType = {
+		name = "GFX_BOS_event_march_sarajevo"
+		texturefile = "gfx/event_pictures/bosnia_draft_event_march_sarajevo.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for event bosnia.204.
+	spriteType = {
+		name = "GFX_BOS_event_montenegro_integration"
+		texturefile = "gfx/event_pictures/bosnia_draft_event_montenegro_integration.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for event bosnia.205.
+	spriteType = {
+		name = "GFX_BOS_event_mostar_conference"
+		texturefile = "gfx/event_pictures/bosnia_draft_event_mostar_conference.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for event bosnia_news.5.
+	spriteType = {
+		name = "GFX_BOS_event_news_allies"
+		texturefile = "gfx/event_pictures/bosnia_draft_event_news_allies.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for event bosnia_news.7.
+	spriteType = {
+		name = "GFX_BOS_event_news_comintern"
+		texturefile = "gfx/event_pictures/bosnia_draft_event_news_comintern.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for event bosnia_news.6.
+	spriteType = {
+		name = "GFX_BOS_event_news_tripartite"
+		texturefile = "gfx/event_pictures/bosnia_draft_event_news_tripartite.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for event bosnia.34.
+	spriteType = {
+		name = "GFX_BOS_event_right_to_rule"
+		texturefile = "gfx/event_pictures/bosnia_draft_event_right_to_rule.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for event bosnia.202.
+	spriteType = {
+		name = "GFX_BOS_event_sanjak_demand"
+		texturefile = "gfx/event_pictures/bosnia_draft_event_sanjak_demand.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for event bosnia.40.
+	spriteType = {
+		name = "GFX_BOS_event_secure_state"
+		texturefile = "gfx/event_pictures/bosnia_draft_event_secure_state.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for event bosnia.15.
+	spriteType = {
+		name = "GFX_BOS_event_serbian_unrest"
+		texturefile = "gfx/event_pictures/bosnia_draft_event_serbian_unrest.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for event bosnia.36.
+	spriteType = {
+		name = "GFX_BOS_event_succession_debate"
+		texturefile = "gfx/event_pictures/bosnia_draft_event_succession_debate.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for event bosnia.33.
+	spriteType = {
+		name = "GFX_BOS_event_travnik_convention"
+		texturefile = "gfx/event_pictures/bosnia_draft_event_travnik_convention.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for event bosnia.39.
+	spriteType = {
+		name = "GFX_BOS_event_workers_programme"
+		texturefile = "gfx/event_pictures/bosnia_draft_event_workers_programme.dds"
+	}
 }

@@ -217,7 +217,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = chetnik_opposition
 			
 			modifier = {
 				stability_factor = -0.4
@@ -237,7 +237,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = saf_ossewabrandwag_2
+			picture = bosnian_army_2
 
 			modifier = {
 				army_core_attack_factor = 0.10
@@ -257,7 +257,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = saf_ossewabrandwag_2
+			picture = croatian_nationalism
 
 			modifier = {
 				production_factory_max_efficiency_factor = -0.1 
@@ -277,7 +277,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = saf_ossewabrandwag_2
+			picture = ustase_influence
 
 			modifier = {
 				production_factory_max_efficiency_factor = -0.05
@@ -296,8 +296,9 @@ ideas = {
 			}
 
 			removal_cost = -1
+			days = 80
 
-			picture = saf_ossewabrandwag_2
+			picture = campaign_of_terror
 
 			modifier = {
 				resistance_growth = -0.10
@@ -316,7 +317,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = saf_ossewabrandwag_2
+			picture = bosniak_occupation
 
 			modifier = {
 				resistance_growth = -0.15
@@ -337,31 +338,11 @@ ideas = {
 			removal_cost = -1
 			days = 365
 
-			picture = saf_ossewabrandwag_2
+			picture = bosniak_fevor
 
 			modifier = {
 				offence = 0.10
 				defence = 0.10
-			}
-		}
-
-		sarajevo_accords = {
-		
-			allowed = {
-				always = yes
-			}
-
-			allowed_civil_war = {
-				always = yes
-			}
-
-			removal_cost = -1
-
-			picture = saf_ossewabrandwag_2
-
-			modifier = {
-				stability_factor = 0.05
-				political_power_factor = 0.1
 			}
 		}
 
@@ -376,8 +357,9 @@ ideas = {
 			}
 
 			removal_cost = -1
+			days = 365
 
-			picture = saf_ossewabrandwag_2
+			picture = generic_agrarian_reform
 
 			modifier = {
 				consumer_goods_factor = -0.05
@@ -396,7 +378,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = saf_ossewabrandwag_2
+			picture = industrialisation
 
 			modifier = {
 				production_speed_buildings_factor = 0.1
@@ -415,7 +397,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = saf_ossewabrandwag_2
+			picture = parliament_construction
 
 			modifier = {
 				consumer_goods_factor = 0.03
@@ -434,7 +416,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = saf_ossewabrandwag_2
+			picture = religion_council
 
 			modifier = {
 				stability_factor = 0.03
@@ -454,7 +436,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = saf_ossewabrandwag_2
+			picture = corruption
 
 			modifier = {
 				stability_factor = -0.15
@@ -474,7 +456,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = saf_ossewabrandwag_2
+			picture = corruption_2
 
 			modifier = {
 				stability_factor = -0.12
@@ -494,7 +476,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = saf_ossewabrandwag_2
+			picture = corruption_3
 
 			modifier = {
 				stability_factor = -0.09
@@ -515,7 +497,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = saf_ossewabrandwag_2
+			picture = no_fascism
 
 			modifier = {
 				fascism_drift = -0.10 
@@ -535,7 +517,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = saf_ossewabrandwag_2
+			picture = universal_healthcare
 
 			modifier = {
 				political_power_gain = -0.3 
@@ -556,7 +538,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = saf_ossewabrandwag_2
+			picture = defensive_ideas
 
 			modifier = {
 				production_speed_bunker_factor = 0.3 
@@ -576,7 +558,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = saf_ossewabrandwag_2
+			picture = war_propaganda
 
 			modifier = {
 				war_support_weekly = 0.001 
@@ -596,7 +578,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = saf_ossewabrandwag_2
+			picture = bosnia_first
 
 			modifier = {
 				political_power_gain = 0.3
@@ -618,31 +600,11 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = saf_ossewabrandwag_2
+			picture = bosniakism
 
 			modifier = {				
 				conscription = 0.05	
 				compliance_gain = 0.05							 
-			}   
-		}
-
-		balkan_domination = {
-		
-			allowed = {
-				always = yes
-			}
-
-			allowed_civil_war = {
-				always = yes
-			}
-
-			removal_cost = -1
-
-			picture = saf_ossewabrandwag_2
-
-			modifier = {				
-				justify_war_goal_time = -0.3 	
-				generate_wargoal_tension = -0.2				 							 
 			}   
 		}
 
@@ -658,7 +620,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = saf_ossewabrandwag_2
+			picture = serb_labour
 
 			modifier = {				
 				consumer_goods_factor = -0.2
@@ -680,7 +642,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = chetnik_opposition_2
 			
 			modifier = {
 				stability_factor = -0.35
@@ -700,7 +662,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = chetnik_opposition_3
 			
 			modifier = {
 				stability_factor = -0.15
@@ -720,7 +682,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = new_economy
 			
 			modifier = {
 				consumer_goods_factor = -0.1
@@ -742,7 +704,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = mobilisation_of_the_masses
 			
 			modifier = {
 				conscription = 0.03  
@@ -761,7 +723,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = patriotic_spirit
 			
 			modifier = {
 				conscription = 0.01
@@ -783,7 +745,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = worker_rights
 			
 			modifier = {
 				industrial_capacity_factory = 0.15
@@ -803,7 +765,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = paracom
 			
 			modifier = {
 				communism_drift = 0.05
@@ -823,7 +785,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = education_reform
 			
 			modifier = {
 				political_power_factor = 0.15   
@@ -842,7 +804,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = generic_new_economic_policy
 			
 			modifier = {
 				consumer_goods_factor = -0.05   
@@ -861,7 +823,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = spb
 			
 			modifier = {
 				conscription = 0.03
@@ -881,7 +843,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = glory_revolution
 			
 			modifier = {
 				conscription = 0.02
@@ -901,7 +863,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = generic_secret_police
 			
 			modifier = {
 				compliance_gain = 0.05   
@@ -920,7 +882,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = cult_personality
 			
 			modifier = {
 				political_power_factor = 0.1
@@ -940,7 +902,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = federal_law
 			
 			modifier = {
 				compliance_gain = 0.1
@@ -960,7 +922,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = PER_islamic_traditions_ns
 			
 			modifier = {
 				industrial_capacity_factory = 0.1 
@@ -982,7 +944,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = jihad
 			
 			modifier = {
 				justify_war_goal_time = -0.3
@@ -1003,7 +965,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = martyrdom
 			
 			modifier = {
 				conscription = 0.05
@@ -1025,7 +987,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = new_madrasas
 			
 			modifier = {
 				research_speed_factor = 0.15   
@@ -1044,7 +1006,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = christian_labour
 			
 			modifier = {
 				consumer_goods_factor = -0.1
@@ -1067,7 +1029,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = jizya_tax
 			
 			modifier = {
 				consumer_goods_factor = -0.05
@@ -1089,7 +1051,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = ways_of_the_old
 			
 			modifier = {
 				neutrality_drift = 0.10    
@@ -1108,7 +1070,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = illyrian_political_movement
 
 			modifier = {
 				neutrality_drift = 0.10
@@ -1127,7 +1089,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = illyrian_political_movement
+			picture = illyrian_union_movement
 
 			modifier = {
 				neutrality_drift = 0.10
@@ -1146,7 +1108,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = education_reform_n
 			
 			modifier = {
 				research_speed_factor = 0.1    
@@ -1165,7 +1127,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = great_depression
+			picture = bosnian_pride
 			
 			modifier = {
 				conscription = 0.02 
@@ -1186,7 +1148,7 @@ ideas = {
 
             removal_cost = -1
 
-            picture = saf_ossewabrandwag_2
+            picture = generic_fortify_the_borders
 
             modifier = {
                 army_core_defence_factor = 0.20
@@ -1205,8 +1167,9 @@ ideas = {
             }
 
             removal_cost = -1
+			days = 100
 
-            picture = great_depression
+            picture = sanjak_volunteers
 
             modifier = {
                 recruitable_population_factor = 0.05
@@ -1224,8 +1187,9 @@ ideas = {
             }
 
             removal_cost = -1
+			days = 100
 
-            picture = great_depression
+            picture = dalmatian_ideas
 
             modifier = {
                 army_morale_factor = 0.05
@@ -1245,7 +1209,7 @@ ideas = {
 
             removal_cost = -1
 
-            picture = great_depression
+            picture = BOS_contested_legitimacy
 
             modifier = {
                 political_power_gain = -0.10
@@ -1264,7 +1228,7 @@ ideas = {
 
             removal_cost = -1
 
-            picture = great_depression
+            picture = BOS_constitutional_monarchy
 
             modifier = {
                 industrial_capacity_factory = 0.10
@@ -1283,7 +1247,7 @@ ideas = {
 
             removal_cost = -1
 
-            picture = great_depression
+            picture = BOS_absolute_monarchy
 
             modifier = {
                 army_org_factor = 0.05

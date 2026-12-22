@@ -7,14 +7,16 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/chetnik_opposition.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea chetnik_opposition_2.
 	spriteType = {
 		name = "GFX_idea_chetnik_opposition_2"
-		texturefile = "gfx/interface/ideas/chetnik_opposition.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_chetnik_opposition_2.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea chetnik_opposition_3.
 	spriteType = {
 		name = "GFX_idea_chetnik_opposition_3"
-		texturefile = "gfx/interface/ideas/chetnik_opposition.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_chetnik_opposition_3.dds"
 	}
 
 	spriteType = {
@@ -33,68 +35,74 @@ spriteTypes = {
 	}
 
 	spriteType = {
-		name = "GFX_idea_sarajevo_accords"
-		texturefile = "gfx/interface/ideas/idea_generic_constitutional_guarantee.dds"
+		name = "GFX_idea_illyrian_union_movement"
+		texturefile = "gfx/interface/ideas/illyrian_union_movement.dds"
 	}
 
-	spriteType = {
-		name = "GFX_idea_agrarian_reform"
-		texturefile = "gfx/interface/ideas/idea_generic_agrarian_reform.dds"
-	}
-
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea industrialisation.
 	spriteType = {
 		name = "GFX_idea_industrialisation"
-		texturefile = "gfx/interface/ideas/idea_generic_central_management.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_industrialisation.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea parliament_construction.
 	spriteType = {
 		name = "GFX_idea_parliament_construction"
-		texturefile = "gfx/interface/ideas/idea_generic_exploit_mines.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_parliament_construction.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea religion_council.
 	spriteType = {
 		name = "GFX_idea_religion_council"
-		texturefile = "gfx/interface/ideas/generic_victors_of_ww1.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_religion_council.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea corruption.
 	spriteType = {
 		name = "GFX_idea_corruption"
-		texturefile = "gfx/interface/ideas/idea_rom_carol_ii_hedonist.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_corruption.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea corruption_2.
 	spriteType = {
 		name = "GFX_idea_corruption_2"
-		texturefile = "gfx/interface/ideas/idea_rom_carol_ii_hedonist.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_corruption_2.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea corruption_3.
 	spriteType = {
 		name = "GFX_idea_corruption_3"
-		texturefile = "gfx/interface/ideas/idea_rom_carol_ii_hedonist.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_corruption_3.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea no_fascism.
 	spriteType = {
 		name = "GFX_idea_no_fascism"
-		texturefile = "gfx/interface/ideas/idea_saf_ossewabrandwag_fascism.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_no_fascism.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea universal_healthcare.
 	spriteType = {
 		name = "GFX_idea_universal_healthcare"
-		texturefile = "gfx/interface/ideas/idea_generic_foreign_capital.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_universal_healthcare.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea defensive_ideas.
 	spriteType = {
 		name = "GFX_idea_defensive_ideas"
-		texturefile = "gfx/interface/ideas/FRA_fortification_focus.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_defensive_ideas.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea war_propaganda.
 	spriteType = {
 		name = "GFX_idea_war_propaganda"
-		texturefile = "gfx/interface/ideas/idea_generic_war_preparation.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_war_propaganda.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea bosnia_first.
 	spriteType = {
 		name = "GFX_idea_bosnia_first"
-		texturefile = "gfx/interface/ideas/idea_generic_war_preparation.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_bosnia_first.dds"
 	}
 
 	spriteType = {
@@ -102,109 +110,106 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/bosniakism.dds"
 	}
 
-	spriteType = {
-		name = "GFX_idea_balkan_domination"
-		texturefile = "gfx/interface/ideas/idea_rom_balkan_dominance.dds"
-	}
-
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea serb_labour.
 	spriteType = {
 		name = "GFX_idea_serb_labour"
-		texturefile = "gfx/interface/ideas/idea_saf_history_of_segregation_2.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_serb_labour.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea new_economy.
 	spriteType = {
 		name = "GFX_idea_new_economy"
-		texturefile = "gfx/interface/ideas/generic_production_bonus.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_new_economy.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea mobilisation_of_the_masses.
 	spriteType = {
 		name = "GFX_idea_mobilisation_of_the_masses"
-		texturefile = "gfx/interface/ideas/generic_intel_bonus.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_mobilisation_of_the_masses.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea patriotic_spirit.
 	spriteType = {
 		name = "GFX_idea_patriotic_spirit"
-		texturefile = "gfx/interface/ideas/generic_manpower_bonus.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_patriotic_spirit.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea worker_rights.
 	spriteType = {
 		name = "GFX_idea_worker_rights"
-		texturefile = "gfx/interface/ideas/generic_production_bonus.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_worker_rights.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea paracom.
 	spriteType = {
 		name = "GFX_idea_paracom"
-		texturefile = "gfx/interface/ideas/trotskyite_plot.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_paracom.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea education_reform.
 	spriteType = {
 		name = "GFX_idea_education_reform"
-		texturefile = "gfx/interface/ideas/generic_research_bonus.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_education_reform.dds"
 	}
 
-	spriteType = {
-		name = "GFX_idea_socialist_economy"
-		texturefile = "gfx/interface/ideas/generic_goods_red_bonus.dds"
-	}
-
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea spb.
 	spriteType = {
 		name = "GFX_idea_spb"
-		texturefile = "gfx/interface/ideas/spa_la_division_azul.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_spb.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea glory_revolution.
 	spriteType = {
 		name = "GFX_idea_glory_revolution"
-		texturefile = "gfx/interface/ideas/idea_ger_the_great_red_menace.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_glory_revolution.dds"
 	}
 
-	spriteType = {
-		name = "GFX_idea_secret_police"
-		texturefile = "gfx/interface/ideas/generic_spy_intel.dds"
-	}
-
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea cult_personality.
 	spriteType = {
 		name = "GFX_idea_cult_personality"
-		texturefile = "gfx/interface/ideas/idea_saf_soviet_advisers.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_cult_personality.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea federal_law.
 	spriteType = {
 		name = "GFX_idea_federal_law"
-		texturefile = "gfx/interface/ideas/generic_pp_unity_bonus.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_federal_law.dds"
 	}
 
-	spriteType = {
-		name = "GFX_idea_sharia_law"
-		texturefile = "gfx/interface/ideas/idea_raj_marginalized_muslim_community_angry.dds"
-	}
-
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea jihad.
 	spriteType = {
 		name = "GFX_idea_jihad"
-		texturefile = "gfx/interface/ideas/idea_raj_marginalized_muslim_community.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_jihad.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea martyrdom.
 	spriteType = {
 		name = "GFX_idea_martyrdom"
-		texturefile = "gfx/interface/ideas/idea_ast_volunteer_defence_corps.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_martyrdom.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea new_madrasas.
 	spriteType = {
 		name = "GFX_idea_new_madrasas"
-		texturefile = "gfx/interface/ideas/idea_jap_duplicate_research.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_new_madrasas.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea christian_labour.
 	spriteType = {
 		name = "GFX_idea_christian_labour"
-		texturefile = "gfx/interface/ideas/idea_saf_history_of_segregation_2.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_christian_labour.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea jizya_tax.
 	spriteType = {
 		name = "GFX_idea_jizya_tax"
-		texturefile = "gfx/interface/ideas/spr_appropriate_church_riches.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_jizya_tax.dds"
 	}
 
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea ways_of_the_old.
 	spriteType = {
 		name = "GFX_idea_ways_of_the_old"
-		texturefile = "gfx/interface/ideas/generic_pp_unity_bonus.dds"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_ways_of_the_old.dds"
 	}
 
 	spriteType = {
@@ -369,4 +374,55 @@ spriteTypes = {
 			name = "GFX_idea_BOS_suad_karat"
 			texturefile = "gfx/interface/ideas/BOS_suad_karat.dds"
 		}
+
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea BOS_absolute_monarchy.
+	spriteType = {
+		name = "GFX_idea_BOS_absolute_monarchy"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_BOS_absolute_monarchy.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea BOS_constitutional_monarchy.
+	spriteType = {
+		name = "GFX_idea_BOS_constitutional_monarchy"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_BOS_constitutional_monarchy.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea BOS_contested_legitimacy.
+	spriteType = {
+		name = "GFX_idea_BOS_contested_legitimacy"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_BOS_contested_legitimacy.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea bosniak_fevor.
+	spriteType = {
+		name = "GFX_idea_bosniak_fevor"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_bosniak_fevor.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea bosniak_occupation.
+	spriteType = {
+		name = "GFX_idea_bosniak_occupation"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_bosniak_occupation.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea campaign_of_terror.
+	spriteType = {
+		name = "GFX_idea_campaign_of_terror"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_campaign_of_terror.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea dalmatian_ideas.
+	spriteType = {
+		name = "GFX_idea_dalmatian_ideas"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_dalmatian_ideas.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea education_reform_n.
+	spriteType = {
+		name = "GFX_idea_education_reform_n"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_education_reform_n.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea sanjak_volunteers.
+	spriteType = {
+		name = "GFX_idea_sanjak_volunteers"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_sanjak_volunteers.dds"
+	}
+	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea ustase_influence.
+	spriteType = {
+		name = "GFX_idea_ustase_influence"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_ustase_influence.dds"
+	}
 }

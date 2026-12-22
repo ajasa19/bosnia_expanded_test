@@ -46,7 +46,7 @@
  bosnia.11.a:0 "May he rot in Prison!"
 
  bosnia.12.t:0 "The Sarajevo Rally"
- bosnia.12.d:0 "With the rise of Bosniak Nationalism across the nation, many who are in support of a Bosniak State rallied today in Sarajevo to show their support for the fascist NSB party. Those who were involved handed papers about the opressed history of the Bosniaks as well as having their voices be heard loud and clear.\n\nBut it is also no secret that this rally, as well as the increased support for the NSB Party, has upset many Croats and Serbs living in the region for their safety. "
+ bosnia.12.d:0 "With Bosniak nationalism rising, supporters of a Bosniak state have gathered in Sarajevo to demonstrate for the NSB party. Their speeches and pamphlets have increased support for the movement, while many Croats and Serbs worry about what the rally means for their future."
  bosnia.12.a:0 "May the Voice of the Opressed be Heard Loud and Clear!"
 
  bosnia.13.t:0 "The Song of the Bosniaks"
@@ -69,7 +69,7 @@
  bosnia.17.a:0 "A day to remember"
 
  bosnia.18.t:0 "The Serbian Question"
- bosnia.18.d:0 "The council has finally passed their act on ways to deal with the Serbian population in our region, but it is split in opinion on what act to pass.\n\nThe government could start the destruction of Serbian culture in our land, and assimilate the Serbs to the point where they will have to, by law, refer to themselves as 'Orthodox Bosniaks'. This move could ensure the unity we have always been searching for.\n\nBut another part of the council disagrees, stating that they are too rooted in their nationalism to submit, and that it was time to return everything they had been doing in the region to Bosniaks, to use the Serbs as free labour instead of assimilation, that this way it will lead to more benefits. But there is no doubt that this choice will lead to the great democratic powers responding negatively, a swell as have an impact on the stability of the region."
+ bosnia.18.d:0 "The council has reached a decision on the future of the Serbian population in Bosnia, but its members remain divided over the policy to pursue. Some advocate assimilation into a single Bosnian identity; others propose stripping Serbs of their citizenship and forcing them into labour. A third group warns that either policy risks deepening unrest and calls instead for equal citizenship and local representation."
  bosnia.18.a:0 "There are no 'Serbs', only Orthodox Bosniaks!"
  bosnia.18.b:0 "Strip them of their citizenship and put them all to work!"
 
@@ -92,8 +92,23 @@
  bosnia.22.b:0 "There is no need"
 
  bosnia.23.t:0 "The Tuzla Conference"
- bosnia.23.d:0 "Today the Bosnian delegation has arrived in the city of Tuzla to discuss a very important part of stabilizing the Bosnian region. The Croats and Serbs have been causing some issues with their support for the Chetnik and Ustasa movement, and there is no doubt that this would also influence our politics in the near future. The delegation has given the green light to prepare operations against these movements and supress them the best we can."
- bosnia.23.a:0 "Excellent"
+ bosnia.23.d:0 "The Tuzla Conference has brought together government officials and regional representatives to start the process of investigating the Ustaše and Chetnik movements in Bosnia and Herzegovina."
+ bosnia.23.a:0 "Begin preparations for a security response"
+
+ bosnia.39.t:0 "The Workers' Programme"
+ bosnia.39.d:0 "Following the denunciation of the privileged upper class, the government has announced a programme to put workers' concerns at the center of public debate. The campaign has energized party organizers and helped build support for the coming reforms."
+ bosnia.39.a:0 "The workers' programme begins"
+
+ bosnia.40.t:0 "Securing the New State"
+ bosnia.40.d:0 "Following the change of government, the new leadership must decide how to secure its authority. It can consolidate the party and state institutions, give priority to political mobilization, or emphasize national unity to bring the country's communities together."
+ bosnia.40.a:0 "Consolidate the new institutions"
+ bosnia.40.b:0 "Mobilize the party and its supporters"
+ bosnia.40.c:0 "Make unity the foundation of the state"
+
+ bosnia.41.t:0 "The Nationalization of the Banks"
+ bosnia.41.d:0 "The government is moving to bring the banking system under public control. It must decide whether to seize the banks immediately or compensate their owners during the transfer."
+ bosnia.41.a:0 "Seize the banks immediately"
+ bosnia.41.b:0 "Compensate owners during the transfer"
 
  bosnia.24.t:0 "Chetnik Meeting Busted"
  bosnia.24.d:0 "Our secret police was keeping a close eye on many chetnik supporters throughout the country, to try and gather any useful information on them and the movement. After careful observations, we manage to locate a secret meeting that would be happening in the city of Prijedor. On the night of the meeting, our police stormed the building and arrested sixteen chetniks, and they would be interrogated soon enough for any more secrets the movement is keeping."
@@ -147,6 +162,10 @@
  bosnia.36.d:0 "With the question of succession before us, the future of the Bosnian crown must be decided. We can establish a constitutional monarchy that preserves democratic government, or grant the monarch absolute authority."
  bosnia.36.a:0 "Establish a Constitutional Monarchy"
  bosnia.36.b:0 "Establish an Absolute Monarchy"
+ bosnia.37.t:0 "The Alignment Debate"
+ bosnia.37.d:0 "The government has begun the debate over Bosnia's place in an increasingly unstable world. One delegation argues that democratic friendship with the Western powers offers security and support. The other argues that Bosnia should preserve its independence and remain neutral, free from the conflicts of foreign blocs."
+ bosnia.37.a:0 "Draw closer to the democratic powers"
+ bosnia.37.b:0 "Preserve Bosnia's neutrality"
 
  BOS_illyrian_invitation_tt:0 "Albania will be invited to join the Illyrian Union. If they accept, every member guarantees their independence. If they refuse, we decide what happens next."
  bosnia.200.t:0 "Invitation to the Illyrian Union"
@@ -199,6 +218,18 @@
  bosnia_news.4.t: "A New Kingdom in the Balkans"
  bosnia_news.4.d: "Sarajevo has declared the restoration of the Bosnian Kingdom, with Safet Bašagić proclaiming himself King of Bosnia. With no direct hereditary claim to the throne, Bašagić instead presents himself as the spiritual successor to Ishak Bey Kraloğlu, the last surviving member of the House of Kotromanić. Citing Bosnia's expanding influence and the need for a unifying national institution, he hopes the restored monarchy will legitimise its authority over newly acquired territories. Whether his claim will gain domestic and international recognition remains uncertain. Nevertheless, Bosnia has joined the ranks of Europe's monarchies once more."
  bosnia_news.4.a: "anyone can become a king"
+
+ bosnia_news.5.t:0 "Bosnia Joins the Allies"
+ bosnia_news.5.d:0 "Bosnia has entered the Allied camp, aligning itself with Britain and its partners. Sarajevo presents the decision as a commitment to collective security and democratic cooperation. The move adds a new Balkan partner to the alliance as tensions continue to rise across Europe."
+ bosnia_news.5.a:0 "The balance in the Balkans shifts"
+
+ bosnia_news.6.t:0 "Bosnia Signs the Tripartite Pact"
+ bosnia_news.6.d:0 "Bosnia has joined the Tripartite Pact, placing itself alongside Germany and its allies. The decision strengthens the Axis position in the Balkans and signals Sarajevo's intention to pursue its ambitions under the protection of a wider power bloc."
+ bosnia_news.6.a:0 "A new alignment in the Balkans"
+
+ bosnia_news.7.t:0 "Bosnia Joins the Comintern"
+ bosnia_news.7.d:0 "Bosnia has joined the Comintern, aligning its government with the Soviet-led international communist movement. The decision carries the rivalry between Europe's political blocs further into the Balkans and gives Moscow a new partner in the region."
+ bosnia_news.7.a:0 "The Comintern gains a Balkan member"
 
  #\n\n
 
