@@ -198,6 +198,11 @@
  bosnia.205.b:0 "Establish better relations"
  bosnia.205.c:0 "Declare Croatia an enemy state"
 
+ bosnia.206.t:0 "Ustaše Demands Union"
+ bosnia.206.d:0 "The Ustaše bloc have submitted a proposal that Bosnia should form a union with the Croatian state to further the unity of the Bosniaks and Croats."
+ bosnia.206.a:0 "Accept their proposal"
+ bosnia.206.b:0 "Refuse the union"
+
  #News
 
  bosnia_news.1.t:0 "The Fall of Belgrade"

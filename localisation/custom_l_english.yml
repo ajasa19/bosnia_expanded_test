@@ -1,7 +1,7 @@
 ﻿l_english:
 
 ########  CUSTOM BOOKMARK TEXT  #########
- BOS_GATHERING_STORM_DESC:0 "Your description of Bosnia in 1936."
+ BOS_GATHERING_STORM_DESC:0 "Bosnia stands at the crossroads of Europe, a nation of Muslims, Croats and Serbs, bound by shared land and divided by ambitions. Its young government faces unrest at home with ethnic tensions growing. In the south Croats seek a union with Croatia while in the west Serb radicals seek to see the border on the Drina disappear. Bosnia must choose its path, will it forge unity among its peoples or remove those who oppose the state?"
 
 
 ########  CUSTOM EFFECT TOOLTIPS  #########
@@ -46,3 +46,7 @@ BOS_kingdom_ADJ:0 "Bosnian"
 BOS_empire:0 "Bosnian Empire"
 BOS_empire_DEF:0 "the Bosnian Empire"
 BOS_empire_ADJ:0 "Bosnian"
+
+BOS_CRO:0 "Union State of Croats and Bosniaks"
+BOS_CRO_DEF:0 "the Union State of Croats and Bosniaks"
+BOS_CRO_ADJ:0 "Croat-Bosniak"

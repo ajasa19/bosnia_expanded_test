@@ -116,7 +116,7 @@ focus_tree = {
         prerequisite = { focus = BOS_establish_parliament }
         relative_position_id = BOS_establish_parliament
 
-        cost = 5
+        cost = 10
 
         ai_will_do = {
             factor = 4
@@ -213,7 +213,7 @@ focus_tree = {
         prerequisite = { focus = BOS_economic_prosperity }
         relative_position_id = BOS_economic_prosperity
 
-        cost = 5
+        cost = 10
 
         ai_will_do = {
             factor = 4
@@ -245,7 +245,7 @@ focus_tree = {
         prerequisite = { focus = BOS_economic_prosperity }
         relative_position_id = BOS_economic_prosperity
 
-        cost = 5
+        cost = 10
 
         ai_will_do = {
             factor = 4
@@ -342,7 +342,7 @@ focus_tree = {
         mutually_exclusive = { focus = BOS_proclaim_neutrality }
         relative_position_id = BOS_alignment_question
 
-        cost = 5
+        cost = 10
 
         ai_will_do = {
             factor = 4
@@ -387,7 +387,7 @@ focus_tree = {
         mutually_exclusive = { focus = BOS_trust_in_the_west }
         relative_position_id = BOS_alignment_question
 
-        cost = 5
+        cost = 10
 
         ai_will_do = {
             factor = 4
@@ -567,7 +567,7 @@ focus_tree = {
         prerequisite = { focus = BOS_corruption_crackdown focus = BOS_united_against_fascism focus = BOS_seek_alliances }
         relative_position_id = BOS_join_the_allies
 
-        cost = 5
+        cost = 10
 
         ai_will_do = {
             factor = 4
@@ -653,7 +653,10 @@ focus_tree = {
         available_if_capitulated = no
 
         completion_reward = {
-            add_ideas = ways_of_the_old
+            add_timed_idea = {
+                idea = ways_of_the_old
+                days = 120
+            }
         }
     }
 
@@ -806,7 +809,7 @@ focus_tree = {
         mutually_exclusive = { focus = BOS_illyrian_awkaning }
         relative_position_id = BOS_empower_united_muslim_organization
 
-        cost = 5
+        cost = 10
 
         ai_will_do = {
             factor = 4
@@ -960,7 +963,7 @@ focus_tree = {
         mutually_exclusive = { focus = BOS_sanjak_declaration }
         relative_position_id = BOS_rapid_rearmament
 
-        cost = 5
+        cost = 10
 
         ai_will_do = {
             factor = 4
@@ -1041,7 +1044,7 @@ focus_tree = {
         prerequisite = { focus = BOS_establish_old_connections }
         relative_position_id = BOS_establish_old_connections
 
-        cost = 5
+        cost = 10
 
         ai_will_do = {
             factor = 4
@@ -1086,7 +1089,7 @@ focus_tree = {
         prerequisite = { focus = BOS_seek_foreign_guarantees }
         relative_position_id = BOS_seek_foreign_guarantees
 
-        cost = 5
+        cost = 12
 
         ai_will_do = {
             factor = 4
@@ -1127,7 +1130,7 @@ focus_tree = {
         mutually_exclusive = { focus = BOS_respect_the_1909_borders }
         relative_position_id = BOS_rapid_rearmament
 
-        cost = 5
+        cost = 10
 
         ai_will_do = {
             factor = 4
@@ -1179,7 +1182,10 @@ focus_tree = {
 
         completion_reward = {
             add_political_power = 100
-            add_ideas = sanjak_volunteers
+            add_timed_idea = {
+                idea = sanjak_volunteers
+                days = 120
+            }
         }
     }
 
@@ -1191,7 +1197,7 @@ focus_tree = {
         prerequisite = { focus = BOS_contact_sanjak_representatives }
         relative_position_id = BOS_contact_sanjak_representatives
 
-        cost = 5
+        cost = 10
 
         ai_will_do = {
             factor = 4
@@ -1236,7 +1242,7 @@ focus_tree = {
         prerequisite = { focus = BOS_demand_sanjak }
         relative_position_id = BOS_demand_sanjak
 
-        cost = 5
+        cost = 12
 
         ai_will_do = {
             factor = 4
@@ -1286,7 +1292,10 @@ focus_tree = {
 
         completion_reward = {
             add_political_power = 100
-            add_ideas = dalmatian_ideas
+            add_timed_idea = {
+                idea = dalmatian_ideas
+                days = 120
+            }
         }
     }
 
@@ -1298,7 +1307,7 @@ focus_tree = {
         prerequisite = { focus = BOS_receive_dalmation_representatives }
         relative_position_id = BOS_receive_dalmation_representatives
 
-        cost = 5
+        cost = 10
 
         ai_will_do = {
             factor = 4
@@ -1343,6 +1352,17 @@ focus_tree = {
                     set_capital = { state = 103 }
                     set_cosmetic_tag = dalmatia
 
+                    set_politics = {
+                        ruling_party = neutrality
+                        elections_allowed = no
+                    }
+                    set_popularities = {
+                        neutrality = 90
+                        democratic = 10
+                        fascism = 0
+                        communism = 0
+                    }
+
                     division_template = {
                         name = "Dalmatian Revolutionary"
                         priority = 1
@@ -1367,33 +1387,37 @@ focus_tree = {
                             owner = PREV
                         }
                     }
-                }
 
-                event_target:BOS_dalmatia = {
-                    set_politics = {
-                        ruling_party = neutrality
-                        elections_allowed = no
+                    # Truce and non-aggression pact with Bosnia
+                    set_truce = {
+                        target = ROOT
+                        days = 365
                     }
-                    set_popularities = {
-                        neutrality = 90
-                        democratic = 10
-                        fascism = 0
-                        communism = 0
+                    ROOT = {
+                        set_truce = {
+                            target = PREV
+                            days = 365
+                        }
                     }
-                }
+                    diplomatic_relation = {
+                        country = ROOT
+                        relation = non_aggression_pact
+                        active = yes
+                    }
 
-                #Dalmatia declares war on Croatia
-                event_target:BOS_dalmatia = {
-                    declare_war_on = {
-                        target = CRO
-                        type = annex_everything
+                    # Bosnia declares war on Croatia
+                    ROOT = {
+                        declare_war_on = {
+                            target = CRO
+                            type = annex_everything
+                        }
                     }
-                }
 
-                # Bosnia declares its own war on Croatia, same enemy
-                declare_war_on = {
-                    target = CRO
-                    type = annex_everything
+                    # Dalmatia joins Bosnia's war
+                    add_to_war = {
+                        targeted_alliance = ROOT
+                        enemy = CRO
+                    }
                 }
             }
         }
@@ -1428,7 +1452,7 @@ focus_tree = {
         prerequisite = { focus = BOS_government_legitimacy }
         relative_position_id = BOS_government_legitimacy
 
-        cost = 5
+        cost = 15
 
         ai_will_do = {
             factor = 4
@@ -1448,7 +1472,7 @@ focus_tree = {
         prerequisite = { focus = BOS_support_dalmatia }
         relative_position_id = BOS_support_dalmatia
 
-        cost = 5
+        cost = 12
 
         ai_will_do = {
             factor = 4
@@ -1609,7 +1633,7 @@ focus_tree = {
         mutually_exclusive = { focus = BOS_one_and_only }
         relative_position_id = BOS_empower_united_muslim_organization
 
-        cost = 5
+        cost = 10
 
         ai_will_do = {
             factor = 4
@@ -1942,7 +1966,7 @@ focus_tree = {
         prerequisite = { focus = BOS_invite_albania }
         relative_position_id = BOS_invite_albania
 
-        cost = 5
+        cost = 10
 
         ai_will_do = { factor = 4 }
 
@@ -1974,7 +1998,7 @@ focus_tree = {
         prerequisite = { focus = BOS_invite_albania }
         relative_position_id = BOS_invite_albania
 
-        cost = 10
+        cost = 15
 
         ai_will_do = {
             factor = 4
@@ -2184,7 +2208,7 @@ focus_tree = {
         x = 0
         y = 1
 
-        cost = 5
+        cost = 10
 
         ai_will_do = {
             factor = 4
@@ -2436,7 +2460,7 @@ focus_tree = {
         x = 0
         y = 4
 
-        cost = 5
+        cost = 10
 
         ai_will_do = {
             factor = 4
@@ -2522,7 +2546,7 @@ focus_tree = {
         x = 0
         y = 1
 
-        cost = 5
+        cost = 15
 
         ai_will_do = {
             factor = 4
@@ -2701,7 +2725,7 @@ focus_tree = {
         x = 0
         y = 2
 
-        cost = 5
+        cost = 12
 
         ai_will_do = {
             factor = 4
@@ -2736,7 +2760,7 @@ focus_tree = {
         x = 0
         y = 1
 
-        cost = 5
+        cost = 12
 
         ai_will_do = {
             factor = 4
@@ -2888,7 +2912,7 @@ focus_tree = {
         x = -2
         y = 1
 
-        cost = 5
+        cost = 7
 
         ai_will_do = {
             factor = 4
@@ -3115,7 +3139,7 @@ focus_tree = {
         x = -1
         y = 2
 
-        cost = 5
+        cost = 10
 
         ai_will_do = {
             factor = 4
@@ -3148,7 +3172,7 @@ focus_tree = {
         x = 0
         y = 1
 
-        cost = 5
+        cost = 10
 
         ai_will_do = {
             factor = 4
@@ -3237,7 +3261,7 @@ focus_tree = {
         prerequisite = { focus = BOS_meet_croation_diplomats }
         relative_position_id = BOS_meet_croation_diplomats
 
-        cost = 5
+        cost = 10
 
         ai_will_do = { factor = 4 }
 
@@ -3281,7 +3305,10 @@ focus_tree = {
         completion_reward = {
             add_manpower = 10000
             add_war_support = 0.05
-            add_ideas = bosniak_fevor
+            add_timed_idea = {
+                idea = bosniak_fevor
+                days = 365
+            }
         }
     }
 
@@ -3293,7 +3320,7 @@ focus_tree = {
         x = 0
         y = 1
 
-        cost = 5
+        cost = 10
 
         ai_will_do = {
             factor = 4
@@ -3339,7 +3366,10 @@ focus_tree = {
 
         completion_reward = {
             add_stability = 0.10
-            add_ideas = campaign_of_terror
+            add_timed_idea = {
+                idea = campaign_of_terror
+                days = 80
+            }
         }
     }
 
@@ -3403,7 +3433,7 @@ focus_tree = {
         prerequisite = { focus = BOS_campaign_of_terror focus = BOS_mass_conversion focus = BOS_land_confiscation}
         relative_position_id = BOS_mass_conversion
 
-        cost = 5
+        cost = 15
 
         ai_will_do = { factor = 4 }
 
@@ -5264,7 +5294,7 @@ focus_tree = {
         y = 1
         relative_position_id = BOS_the_sarajevo_march
 
-        cost = 5
+        cost = 10
 
         ai_will_do = {
             factor = 20
@@ -5445,7 +5475,7 @@ focus_tree = {
         y = 1
         relative_position_id = BOS_nationalize_the_banks
 
-        cost = 5
+        cost = 8
 
         ai_will_do = {
             factor = 20
@@ -5569,7 +5599,7 @@ focus_tree = {
         y = 1
         relative_position_id = BOS_invite_the_marshal
 
-        cost = 5
+        cost = 12
 
         ai_will_do = {
             factor = 20
@@ -6033,7 +6063,7 @@ focus_tree = {
         y = 1
         relative_position_id = BOS_liberate_southern_workers
 
-        cost = 5
+        cost = 15
 
         ai_will_do = {
             factor = 20

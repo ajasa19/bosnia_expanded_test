@@ -1013,6 +1013,7 @@ country_event = {
         complete_national_focus = BOS_root_out_the_ustase
         remove_ideas = croatian_nationalism
         add_ideas = ustase_influence
+        country_event = { id = bosnia.206 days = 250 }
     }
 
     option = {
@@ -1038,7 +1039,42 @@ country_event = {
         }
     }
 }
-  
+
+country_event = {
+    id = bosnia.206
+    title = bosnia.206.t
+    desc = bosnia.206.d
+    picture = GFX_BOS_event_mostar_conference
+
+    is_triggered_only = yes
+
+    trigger = {
+        country_exists = CRO
+    }
+
+    option = {
+        name = bosnia.206.a
+        set_cosmetic_tag = BOS_CRO
+
+        if = {
+            limit = { country_exists = CRO }
+            annex_country = {
+                target = CRO
+                transfer_troops = yes
+            }
+            every_state = {
+            limit = { is_core_of = CRO }
+            add_core_of = ROOT
+            }
+        }
+    }
+
+    option = {
+        name = bosnia.206.b
+        add_stability = -0.10
+        add_political_power = -200
+    }
+}
     
 
     

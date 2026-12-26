@@ -281,7 +281,7 @@ ideas = {
 
 			modifier = {
 				production_factory_max_efficiency_factor = -0.05
-				add_stability = 0.5
+				stability_factor = 0.5
 			}
 		}
 
@@ -296,7 +296,6 @@ ideas = {
 			}
 
 			removal_cost = -1
-			days = 80
 
 			picture = generic_purge
 
@@ -336,33 +335,12 @@ ideas = {
 			}
 
 			removal_cost = -1
-			days = 365
 
 			picture = bosniak_fevor
 
 			modifier = {
 				offence = 0.10
 				defence = 0.10
-			}
-		}
-
-		agrarian_reform = {
-		
-			allowed = {
-				always = yes
-			}
-
-			allowed_civil_war = {
-				always = yes
-			}
-
-			removal_cost = -1
-			days = 365
-
-			picture = generic_agrarian_reform
-
-			modifier = {
-				consumer_goods_factor = -0.05
 			}
 		}
 
@@ -1050,7 +1028,6 @@ ideas = {
 			}
 
 			removal_cost = -1
-			days = 120
 
 			picture = ast_abandon_the_westminster_system
 			
@@ -1168,7 +1145,6 @@ ideas = {
             }
 
             removal_cost = -1
-			days = 100
 
             picture = sanjak_volunteers
 
@@ -1188,7 +1164,6 @@ ideas = {
             }
 
             removal_cost = -1
-			days = 100
 
             picture = dalmatian_ideas
 
